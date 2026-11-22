@@ -9,10 +9,10 @@
   "repo": "angrypandahu/yingji-releases",
   "downloads": {
     "mac": {
-      "version": "v0.1.14",
-      "file": "Yingji-0.1.14-macOS-arm64.dmg",
-      "bytes": 184566621,
-      "sha256": "68064e57bb652cfaec3a08cba236607690db60e1923940d6028b316876528dc5"
+      "version": "v0.1.15",
+      "file": "Yingji-0.1.15-macOS-arm64.dmg",
+      "bytes": 184567044,
+      "sha256": "cd48b00c68e9265c7fa9bcc11593bf74501e9fe76056b7dcde0e7d2b9ca6c190"
     },
     "windows": {
       "version": "v0.1.15",

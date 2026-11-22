@@ -13,6 +13,12 @@
       "file": "Yingji-0.1.14-macOS-arm64.dmg",
       "bytes": 184566621,
       "sha256": "68064e57bb652cfaec3a08cba236607690db60e1923940d6028b316876528dc5"
+    },
+    "windows": {
+      "version": "v0.1.15",
+      "file": "Yingji-0.1.15-Windows-x64.exe",
+      "bytes": 153168879,
+      "sha256": "0fa69b39f136fd0ea6c5a89964a37b74cea101bbcfdecde09dce3b3fb88f8d68"
     }
   }
 }

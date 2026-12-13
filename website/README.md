@@ -38,3 +38,7 @@ yingji-deploy ALL=(root) NOPASSWD: /usr/local/bin/deploy-yingji-website ""
 ```
 
 部署命令从标准输入读取当前页面的 SHA-256，从公开仓库 main 取回对应页面，校验后原子替换。ECS 在本机检查站点返回的完整页面摘要；失败时恢复上一份页面。最近一次部署前的页面保存在 `/var/backups/yingji-website/index.previous.html`。
+
+## YJ-PILOT-01 · 本地试用
+
+设计依据为 yingji-design 提交 86ffc346cd9a567d3b5d2a26558eb7f1e7d457ea 的 tasks/v0.2_yingji，2026-12-14 确认用于本地实现。仍只生成单文件，保留分平台发布检查。试用统计仅在 http://127.0.0.1 的本地收集器预览中可选，正式域名不发送。渠道参数 src 接受 xhs、bili、douyin、v2ex、group。下载点击不代表下载安装成功。

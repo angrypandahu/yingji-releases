@@ -39,6 +39,8 @@ yingji-deploy ALL=(root) NOPASSWD: /usr/local/bin/deploy-yingji-website ""
 
 部署命令从标准输入读取当前页面的 SHA-256，从公开仓库 main 取回对应页面，校验后原子替换。ECS 在本机检查站点返回的完整页面摘要；失败时恢复上一份页面。最近一次部署前的页面保存在 `/var/backups/yingji-website/index.previous.html`。
 
-## YJ-PILOT-01 · 本地试用
+## 官网统计
 
-设计依据为 yingji-design 提交 86ffc346cd9a567d3b5d2a26558eb7f1e7d457ea 的 tasks/v0.2_yingji，2026-12-14 确认用于本地实现。仍只生成单文件，保留分平台发布检查。试用统计仅在 http://127.0.0.1 的本地收集器预览中可选，正式域名不发送。渠道参数 src 接受 xhs、bili、douyin、v2ex、group。下载点击不代表下载安装成功。
+只在正式官网两个 HTTPS 域名和本机试用服务提供自愿统计。默认关闭，取消后停止后续事件并删除浏览器中的统计标识。浏览器按北京时间每天生成一个新的随机编号，渠道 src 仅接受 xhs、bili、douyin、v2ex、group，其他统一记为 direct。同源 /events 接收 visit、mac、windows，不带 Cookie、完整来源页或下载地址。点击数不等于安装数。统计不可用时不影响下载。
+
+正式站需先准备同源统计服务再部署页面。没有公开报表入口。统计事件与网关常规访问日志分开，生产统计保留 30 天，按天清理。客户端不使用此接口。

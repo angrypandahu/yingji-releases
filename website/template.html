@@ -70,12 +70,13 @@ details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointe
 <details><summary>哪些内容留在本地？</summary><p>视频转写在电脑上完成。整理时，所选助手需要处理转写等任务内容。启用飞书发布后，文档和配图会发送至你授权的飞书目录。</p></details>
 <details><summary>发给飞书后没有收到笔记怎么办？</summary><p>确认电脑已唤醒、影记正在运行、发布和回执都已开启。在「处理任务」里找到原消息，恢复来源登录或助手连接后，点「继续原收件」。</p></details>
 <details><summary>支持公众号文章和旧资料库吗？</summary><p>在「设置 → 集成」开启公众号文章接收后，可在飞书私聊发送文章链接。升级后如找不到原资料库，可重新定位原目录。</p></details>
-<p class="small"><label><input type="checkbox" id="stats"> 参与匿名试用统计</label> · 仅记录每日随机编号、渠道、页面访问和下载点击，可随时取消。<span id="stats-state" role="status"></span></p>
+<p class="small"><label><input type="checkbox" id="stats"> 参与官网使用统计</label> · 勾选后将每日随机编号、渠道、访问与下载点击发送给影记。统计仅保存编号的每日摘要及事件，保留 30 天。取消即可停止后续发送。<span id="stats-state" role="status"></span></p>
 </section>
 </main>
 <footer class="wrap"><div>© 2026 旌甡电子</div><div class="links"><a href="https://github.com/angrypandahu/yingji-releases/releases">历次更新</a><a href="https://github.com/angrypandahu/yingji-releases/issues">反馈问题</a></div></footer>
 <dialog aria-label="查看实录或笔记"><button class="btn">关闭 ×</button><img alt="放大预览"></dialog>
 <script>
+const channels=['xhs','bili','douyin','v2ex','group']
 const dialog=document.querySelector('dialog')
 const large=dialog.querySelector('img')
 large.onerror=()=>{large.alt='图片加载失败，请关闭后重试'}
@@ -90,17 +91,21 @@ for(const img of document.querySelectorAll('main img')){
   if(img.complete&&!img.naturalWidth)retry()
 }
 document.querySelector('#copy').onclick=async()=>{
-  const url='https://jingshenkeji.cn/'
+  const src=new URLSearchParams(location.search).get('src')
+  const url='https://jingshenkeji.cn/'+(channels.includes(src)?'?src='+src:'')
   const result=document.querySelector('#copied')
   try{await navigator.clipboard.writeText(url);result.textContent=' 已复制'}catch{result.textContent=' 请复制 '+url}
 }
-// 本地试用，生产域名不发送事件。
+// 仅在正式官网与本机试用服务启用，始终需要主动选择。
 const opt=document.querySelector('#stats'), state=document.querySelector('#stats-state')
-if(location.protocol!=='http:'||location.hostname!=='127.0.0.1'){
+const official=['https://jingshenkeji.cn','https://www.jingshenkeji.cn'].includes(location.origin)
+const local=location.protocol==='http:'&&location.hostname==='127.0.0.1'
+if(!official&&!local){
   opt.closest('p').hidden=true
 }else{
+  if(local)opt.parentElement.nextSibling.textContent=' · 本机试用，数据仅留在本机。'
   const channel=new URLSearchParams(location.search).get('src')
-  const source=['xhs','bili','douyin','v2ex','group'].includes(channel)?channel:'direct'
+  const source=channels.includes(channel)?channel:'direct'
   function track(kind){
     if(!opt.checked)return
     try{
@@ -114,18 +119,23 @@ if(location.protocol!=='http:'||location.hostname!=='127.0.0.1'){
         headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,source,id:key.slice(11)})})
         .then(r=>{if(!r.ok)throw Error()})
         .catch(()=>{if(opt.checked)state.textContent=' 统计暂不可用，不影响下载。'})
-    }catch{state.textContent=' 浏览器未允许本地统计。'}
+    }catch{state.textContent=' 当前浏览器无法启用统计。'}
   }
+  opt.checked=false
   opt.onchange=()=>{
     state.textContent=''
     try{
       if(opt.checked){localStorage.setItem('yj-pilot','1');track('visit')}
       else{localStorage.removeItem('yj-pilot');localStorage.removeItem('yj-day')}
-    }catch{opt.checked=false;state.textContent=' 浏览器未允许本地统计。'}
+    }catch{opt.checked=false;state.textContent=' 浏览器未允许保存统计选项。'}
   }
   try{opt.checked=localStorage.getItem('yj-pilot')==='1'}catch{}
   window.addEventListener('storage',event=>{
     if(!event.key||event.key==='yj-pilot')opt.checked=event.newValue==='1'
+  })
+  window.addEventListener('pageshow',event=>{
+    if(!event.persisted)return
+    try{opt.checked=localStorage.getItem('yj-pilot')==='1'}catch{opt.checked=false}
   })
   track('visit')
   document.querySelector('#download').addEventListener('click',()=>track('mac'))

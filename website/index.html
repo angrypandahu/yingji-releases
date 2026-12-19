@@ -3,8 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>影记 · 把收藏的视频变成配图笔记</title>
-<meta name="description" content="把抖音、小红书、B 站收藏的教程整理成配图笔记。保存到电脑，也可以从飞书收发。">
+<title>影记视频笔记官网｜把收藏的视频转成图文笔记 · 电脑版下载</title>
+<meta name="description" content="影记是一款电脑端视频笔记工具。同步抖音、小红书、B 站收藏，按标题找回教程，在电脑上转写视频，搭配自己的 AI 助手整理步骤和配图。支持 Mac（Apple Silicon）和 Windows x64。">
+<link rel="canonical" href="https://jingshenkeji.cn/">
+<meta name="baidu-site-verification" content="codeva-7cBmFTiVl8" />
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jingshenkeji.cn/">
+<meta property="og:title" content="影记视频笔记官网 · 电脑版下载">
+<meta property="og:description" content="把收藏的视频整理成图文笔记，在电脑上找回需要的那一步。">
+<meta property="og:image" content="https://yj.jingshenkeji.cn/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "影记",
+  "alternateName": "影记视频笔记",
+  "url": "https://jingshenkeji.cn/",
+  "image": "https://yj.jingshenkeji.cn/icon.png",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": ["macOS (Apple Silicon)", "Windows x64"],
+  "inLanguage": "zh-CN",
+  "description": "同步视频收藏，在电脑上转写视频，搭配自己的 AI 助手将教程整理成图文笔记。"
+}
+</script>
 <link rel="icon" href="https://yj.jingshenkeji.cn/icon.png">
 <style>
 *{box-sizing:border-box}html{scroll-padding-top:80px}body{margin:0;color:#262721;background:#faf9f4;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
@@ -24,21 +45,41 @@ h2{font-size:clamp(27px,3vw,41px);letter-spacing:-.03em;line-height:1.35}p{margi
 .text{border:0;padding:0;background:none;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .media{position:relative;border:1px solid var(--line);padding:0;display:block;width:100%;background:#f1efe6;border-radius:12px;overflow:hidden;min-height:100px}.media img{display:block;width:100%;height:auto}.media span{display:block;padding:12px;background:white}
 dialog{padding:12px;border-radius:12px;border:none;max-width:min(96%,1080px);max-height:93dvh}dialog::backdrop{background:#171912b8}dialog img{display:block;max-width:100%;margin:auto}dialog button{display:block;margin:0 0 10px auto}
-details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}footer{padding:25px 0 50px;flex-wrap:wrap}.copy{display:none}.links{display:flex;gap:14px;flex-wrap:wrap}#install .btn{font-size:16px}#install .small{max-width:760px}#install h2{margin:0 0 16px}
-@media(max-width:850px){.pair{grid-template-columns:1fr;gap:30px}.hero{padding:36px 0 46px}h1{font-size:clamp(35px,9.5vw,54px)}.hero p{font-size:16px;margin:14px 0}.paper{padding:18px 20px}.paper p{font-size:14px}.paper h3{font-size:21px;margin:10px 0}.bar{height:58px}.bar nav a:not(.btn){display:none}.copy{display:block}.buttons{margin:18px 0 10px;gap:10px}.btn{padding:10px 15px;gap:8px}.label{margin-bottom:9px}.small{font-size:13px}section{padding:42px 0}.media{order:2}#install .btn{width:100%}footer{gap:10px}.brand{font-size:18px}}
+details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}footer{padding:25px 0 50px;flex-wrap:wrap}.links{display:flex;gap:14px;flex-wrap:wrap}#install .btn{font-size:16px}#install .small{max-width:760px}#install h2{margin:0 0 16px}
+@media(max-width:850px){.pair{grid-template-columns:1fr;gap:30px}.hero{padding:36px 0 46px}h1{font-size:clamp(35px,9.5vw,54px)}.hero p{font-size:16px;margin:14px 0}.paper{padding:18px 20px}.paper p{font-size:14px}.paper h3{font-size:21px;margin:10px 0}.bar{height:58px}.bar nav a:not(.btn){display:none}.buttons{margin:18px 0 10px;gap:10px}.btn{padding:10px 15px;gap:8px}.label{margin-bottom:9px}.small{font-size:13px}section{padding:42px 0}.media{order:2}#install .btn{width:100%}footer{gap:10px}.brand{font-size:18px}}
+.transfer{display:none}.transfer .btn{width:100%;gap:10px;min-height:50px}
+.transfer .btn:disabled{opacity:.7;cursor:wait}.transfer .small{display:block;line-height:1.6;margin-top:9px}
+.transfer input{width:100%;font:inherit;border-radius:7px;padding:8px;margin-top:8px;background:white;color:inherit;border:1px solid #978e7e}
+.transfer [role=status]:not(:empty){color:var(--accent);font-weight:600}
+.transfer [role=status]:not(:empty)+span{display:none}
+#install .buttons{margin-top:18px}#install .btn{min-height:50px}
+@media(max-width:850px),(pointer:coarse) and (hover:none){
+  .transfer{display:block;max-width:465px;margin:20px 0 12px}
+  .hero .buttons,.hero .requirements{display:none}
+  #install .buttons{margin:0 0 18px}
+  #install .transfer{margin-bottom:24px}
+  .packages{padding-top:18px;border-top:1px solid var(--line)}
+  .packages .btn,.packages .btn:hover{color:#292b23;background:transparent;border:1px solid #aaa999}
+}
 [hidden]{display:none!important}
 </style>
 </head>
 <body id="top">
-<header><div class="wrap bar"><a class="brand" href="#top"><img src="https://yj.jingshenkeji.cn/icon.png" alt="">影记</a><nav><a href="#collections">收藏同步</a><a href="#demo">飞书实录</a><a href="#faq">常见问题</a><a class="btn" href="#install">下载桌面版 ↓</a></nav></div></header>
+<header><div class="wrap bar"><a class="brand" href="#top"><img src="https://yj.jingshenkeji.cn/icon.png" alt="">影记</a><nav><a href="#collections">收藏同步</a><a href="#demo">飞书实录</a><a href="#faq">常见问题</a><a class="btn" href="#install">电脑版下载 ↓</a></nav></div></header>
 <main class="wrap">
 <section class="hero pair">
 <div>
-<div class="label">抖音　/　小红书　/　B 站</div>
-<h1>把收藏的视频<br>变成<span>配图笔记</span></h1>
-<p>忘了教程里关键的一步？影记把步骤和对应画面放在一起，翻开笔记就能接着做。</p>
+<div class="label">影记视频笔记　/　电脑版</div>
+<h1>把收藏的视频<br>整理成<span>图文笔记</span></h1>
+<p>抖音、小红书、B 站收藏的教程，按标题就能找回。影记把关键步骤和对应画面放在一起，翻开笔记就能接着做。</p>
 <div class="buttons"><a class="btn" href="#install">下载影记 ↓</a><a class="btn light" href="#collections">看收藏同步</a></div>
-<div class="small">电脑本地转写 · 整理需自备 AI 助手 · 飞书可选</div>
+<div class="small requirements">电脑本地转写 · 整理需自备 AI 助手 · 飞书可选</div>
+<div class="transfer">
+<button hidden class="btn" id="copy" aria-describedby="copied"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>复制电脑下载链接</button>
+<div class="small"><span id="copied" role="status"></span><span hidden>把链接发给自己，在电脑上打开下载安装。</span></div>
+<input hidden readonly aria-label="电脑下载链接">
+<noscript>请复制下方链接，发给自己，在电脑上打开。<br><strong>https://jingshenkeji.cn/#install</strong></noscript>
+</div>
 </div>
 <article class="paper">
 <div class="paperhead"><strong>笔记摘录</strong><span>传统工艺　/　制糖</span></div>
@@ -50,22 +91,30 @@ details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointe
 </article>
 </section>
 <section class="pair" id="collections">
-<div><div class="label">收藏同步</div><h2>照常点收藏，<br>回电脑挑一条整理</h2>
-<p>连接来源账号，在影记的「收藏夹」点「检查新增」，挑出值得再看的视频。也可以设定每天整理的时间。</p><p class="small">定时任务首次扫描只登记已有作品，之后才会自动整理新增视频。处理时电脑需要开机，影记需要运行。</p><a href="#install">下载桌面版 ↓</a></div>
+<div><div class="label">收藏同步</div><h2>只记得几个字，<br>怎么找回收藏的教程？</h2>
+<p>连接来源账号，在影记的「收藏夹」点「检查新增」。比如想重看制糖的步骤，输入标题里的「黄泥」，就能找到《黄泥淋糖法》。选中视频整理成笔记，也可以设定每天自动整理新增收藏。</p><p class="small">定时任务首次扫描只登记已有作品，之后才会自动整理新增视频。处理时电脑需要开机，影记需要运行。</p><a href="#install">下载桌面版 ↓</a></div>
 <button class="media" data-image="https://yj.jingshenkeji.cn/collections.gif"><img loading="lazy" src="https://yj.jingshenkeji.cn/collections.gif" alt="在抖音点收藏，在影记检查新增"><span>放大看收藏同步实录 ↗</span></button>
 </section>
 <section class="pair" id="demo">
 <button class="media" data-image="https://yj.jingshenkeji.cn/feishu-chat.gif"><img loading="lazy" src="https://yj.jingshenkeji.cn/feishu-chat.gif" alt="飞书发送视频与收到文档的过程"><span>放大看飞书实录 · 等待已省略 ↗</span></button>
 <div><div class="label">飞书可选</div><h2>发链接的地方，<br>也是收笔记的地方</h2><p>授权飞书，选择「整理并发布飞书」并打开回执。往影记助手私聊发一条视频链接，处理完成后就能在原对话里打开笔记。</p><p class="small">不用飞书也可以。Markdown 文件和配图保存在你选的电脑目录。</p></div>
 </section>
-<section id="install"><h2>从一条想重看的视频开始</h2>
-<p>安装后选择资料目录，按向导准备转写模型并连接自己的 AI 助手。<br>先整理一条视频，确认笔记好用，再设置定时任务。</p>
-<div class="copy"><button class="text" id="copy">复制官网地址，回电脑下载</button><span id="copied" role="status"></span></div>
+<section id="install"><h2>下载影记电脑版</h2>
+<p>在电脑上安装，按向导准备本地转写模型，连接自己的 AI 助手。<br>先整理一条视频，再设置定时任务。</p>
+<div class="transfer">
+<button hidden class="btn" id="copy-install" aria-describedby="copied-install"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>复制电脑下载链接</button>
+<div class="small"><span id="copied-install" role="status"></span><span hidden>把链接发给自己，在电脑上打开下载安装。</span></div>
+<input hidden readonly aria-label="电脑下载链接">
+<noscript>请复制下方链接，发给自己，在电脑上打开。<br><strong>https://jingshenkeji.cn/#install</strong></noscript>
+</div>
+<div class="packages">
 <div class="buttons"><a class="btn" id="download" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-macOS-arm64.dmg" download>下载 Mac 版 · 176MB</a><a class="btn" id="download-windows" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-Windows-x64.exe" download>下载 Windows 版 · 146MB</a></div>
 <div class="small">Mac Apple Silicon v0.1.15 · 临时签名，未经 Apple 公证<br>Windows x64 v0.1.15 · 安装包未使用代码签名证书</div>
 <p class="small links"><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Mac v0.1.15 发行说明与校验文件</a><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Windows v0.1.15 发行说明与校验文件</a></p>
+</div>
 </section>
 <section id="faq"><h2>安装前你可能想知道</h2>
+<details><summary>影记能装在手机上吗？</summary><p>目前提供 Mac（Apple Silicon）和 Windows x64 电脑版。用手机打开官网时，复制电脑下载链接，粘贴到微信「文件传输助手」发给自己，再用电脑打开。安装后也可以在手机上照常收藏视频。</p></details>
 <details open><summary>需要准备什么？会有额外费用吗？</summary><p>需要一台受支持的电脑、存放视频和模型的空间，以及可用的整理助手，例如 Codex 或 Claude Code。助手的订阅或调用费用由对应服务决定。</p></details>
 <details><summary>哪些内容留在本地？</summary><p>视频转写在电脑上完成。整理时，所选助手需要处理转写等任务内容。启用飞书发布后，文档和配图会发送至你授权的飞书目录。</p></details>
 <details><summary>发给飞书后没有收到笔记怎么办？</summary><p>确认电脑已唤醒、影记正在运行、发布和回执都已开启。在「处理任务」里找到原消息，恢复来源登录或助手连接后，点「继续原收件」。</p></details>
@@ -90,12 +139,33 @@ for(const img of document.querySelectorAll('main img')){
   img.onerror=retry
   if(img.complete&&!img.naturalWidth)retry()
 }
-document.querySelector('#copy').onclick=async()=>{
-  const src=new URLSearchParams(location.search).get('src')
-  const url='https://jingshenkeji.cn/'+(channels.includes(src)?'?src='+src:'')
-  const result=document.querySelector('#copied')
-  try{await navigator.clipboard.writeText(url);result.textContent=' 已复制'}catch{result.textContent=' 请复制 '+url}
+const channel=new URLSearchParams(location.search).get('src')
+const installURL='https://jingshenkeji.cn/'+(channels.includes(channel)?'?src='+channel:'')+'#install'
+for(const row of document.querySelectorAll('.transfer')){
+  const button=row.querySelector('button'), result=row.querySelector('[role=status]'), field=row.querySelector('input')
+  button.hidden=false
+  result.nextElementSibling.hidden=false
+  field.value=installURL
+  field.onclick=()=>field.select()
+  button.onclick=async()=>{
+    button.disabled=true
+    field.hidden=true
+    result.textContent='正在复制…'
+    try{
+      await navigator.clipboard.writeText(installURL)
+      result.textContent='已复制。粘贴到微信「文件传输助手」，在电脑上打开链接。'
+    }catch{
+      result.textContent='请长按复制下方链接，发给自己后在电脑上打开。'
+      field.hidden=false
+      field.focus()
+      field.select()
+    }finally{button.disabled=false}
+  }
 }
+const platform=navigator.userAgentData?.platform||navigator.platform
+const mac=document.querySelector('#download'), win=document.querySelector('#download-windows')
+if(/^Win/i.test(platform))mac.before(win)
+if(/^(Win|Mac)/i.test(platform))mac.parentElement.lastElementChild.classList.add('light')
 // 仅在正式官网与本机试用服务启用，始终需要主动选择。
 const opt=document.querySelector('#stats'), state=document.querySelector('#stats-state')
 const official=['https://jingshenkeji.cn','https://www.jingshenkeji.cn'].includes(location.origin)
@@ -104,7 +174,6 @@ if(!official&&!local){
   opt.closest('p').hidden=true
 }else{
   if(local)opt.parentElement.nextSibling.textContent=' · 本机试用，数据仅留在本机。'
-  const channel=new URLSearchParams(location.search).get('src')
   const source=channels.includes(channel)?channel:'direct'
   function track(kind){
     if(!opt.checked)return

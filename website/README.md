@@ -44,3 +44,13 @@ yingji-deploy ALL=(root) NOPASSWD: /usr/local/bin/deploy-yingji-website ""
 只在正式官网两个 HTTPS 域名和本机试用服务提供自愿统计。默认关闭，取消后停止后续事件并删除浏览器中的统计标识。浏览器按北京时间每天生成一个新的随机编号，渠道 src 仅接受 xhs、bili、douyin、v2ex、group，其他统一记为 direct。同源 /events 接收 visit、mac、windows，不带 Cookie、完整来源页或下载地址。点击数不等于安装数。统计不可用时不影响下载。
 
 正式站需先准备同源统计服务再部署页面。没有公开报表入口。统计事件与网关常规访问日志分开，生产统计保留 30 天，按天清理。客户端不使用此接口。
+
+## 搜索与手机入口
+
+官网首页的规范地址是 https://jingshenkeji.cn/ 。标题、简介、分享卡片和应用信息随模板直接输出。应用支持的平台依照本次可下载的安装包生成。仅向搜索引擎提交规范首页，下载锚点和来源参数不单独提交。网站服务另行提供 /robots.txt 和 /sitemap.xml，更新 HTML 不会替换站点服务。
+
+手机首屏与安装区复制 https://jingshenkeji.cn/#install ，只保留统计中已定义的来源参数。链接交给用户自行发送，剪贴板不可用时显示手动复制地址。电脑安装区按系统调整显示顺序，芯片和签名信息见安装包下方。站内说明、仓库首页和分享内容均使用稳定下载入口，避免固定到历史安装包。
+
+发版前执行 `python3 -B -m unittest discover -s website` 和 `python3 -B website/build.py --check`，核对生成的页面、安装地址与搜索信息，再提交模板和生成文件。
+
+首页模板中的 baidu-site-verification 是百度要求长期保留的公开站点验证标签。发版时保持标签可在原始 HTML 中读取。请勿将站长账号、访问凭证或推送令牌放入网页和仓库。

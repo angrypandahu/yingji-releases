@@ -1,4 +1,6 @@
 import hashlib
+import json
+import re
 from io import BytesIO
 import unittest
 from unittest.mock import patch
@@ -58,6 +60,26 @@ class WebsiteReleaseTest(unittest.TestCase):
         self.assertIn(exe, self.page())
         self.missing.add(exe)
         self.assertNotIn("下载 Windows 版", self.page())
+
+    def test_search_metadata_tracks_available_platforms(self):
+        build.apply_release(self.site, release("v0.1.15", "mac", "windows"))
+        for windows in (True, False):
+            if not windows:
+                self.missing.add("Yingji-0.1.15-Windows-x64.exe")
+            page = self.page()
+            self.assertEqual(page.count('<link rel="canonical" href="https://jingshenkeji.cn/">'), 1)
+            self.assertIn("<title>影记视频笔记", page)
+            self.assertEqual(page.count('<h1>'), 1)
+            self.assertNotIn("{{", page)
+            scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+            self.assertEqual(len(scripts), 1)
+            app = json.loads(scripts[0])
+            self.assertEqual(app["@type"], "SoftwareApplication")
+            self.assertEqual(app["url"], "https://jingshenkeji.cn/")
+            self.assertEqual("Windows x64" in app["operatingSystem"], windows)
+            self.assertEqual('id="download-windows"' in page, windows)
+            self.assertIn('id="install"', page)
+            self.assertIn('id="copy"', page)
 
     def test_reject_untrusted_release_or_mismatched_file(self):
         data = release("v0.1.15", "windows")

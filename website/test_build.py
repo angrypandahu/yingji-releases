@@ -21,7 +21,7 @@ def release(tag, *platforms):
 class WebsiteReleaseTest(unittest.TestCase):
     def setUp(self):
         self.site = dict(base_url="https://oss.example", repo="owner/releases",
-                         icon="icon", demos=dict.fromkeys(("feishu_chat", "feishu_note", "collections"), "demo"),
+                         icon="icon", demos=json.loads((build.ROOT / "site.json").read_text())["demos"],
                          downloads={})
         self.missing = set()
 
@@ -59,7 +59,38 @@ class WebsiteReleaseTest(unittest.TestCase):
         build.apply_release(self.site, release("v0.1.17", "windows"))
         self.assertIn(exe, self.page())
         self.missing.add(exe)
-        self.assertNotIn("下载 Windows 版", self.page())
+        self.assertNotIn('id="download-windows"', self.page())
+
+    def test_page_contains_scripts_icons_and_versioned_media(self):
+        page = self.page()
+        self.assertNotRegex(page, r'设计预览|<script[^>]+src=|href="style.css"|assets/icons/|\bmedia/')
+        self.assertIn("data:image/svg+xml;base64,", page)
+        self.assertIn("Lucide Icons and Contributors", page)
+        self.assertIn('name="baidu-site-verification"', page)
+        self.assertIn('id="copy-install"', page)
+        self.assertEqual(page.count('preload="none"'), 2)
+        self.assertEqual(page.count('class="cue"'), 3)
+        self.assertIn("fetch('/events'", page)
+        self.assertNotRegex(page.lower(), r"<video\b[^>]*\sautoplay\b")
+        for name in self.site["demos"].values():
+            self.assertIn("https://oss.example/" + name, page)
+        for anchor in ("demo", "collections", "compare", "install", "faq"):
+            self.assertEqual(page.count('id="' + anchor + '"'), 1)
+
+    def test_missing_media_fails_before_deploy(self):
+        self.missing.add(self.site["demos"]["source_video"])
+        with self.assertRaises(HTTPError):
+            self.page()
+
+    def test_checked_in_output_matches_template(self):
+        site = json.loads((build.ROOT / "site.json").read_text())
+        page = (build.ROOT / "index.html").read_text()
+        expected = build.render(site, (build.ROOT / "template.html").read_text())
+        if "windows" in site["downloads"] and 'id="download-windows"' not in page:
+            # 构建时 Windows 安装包可能暂时返回 403 或 404。
+            del site["downloads"]["windows"]
+            expected = build.render(site, (build.ROOT / "template.html").read_text())
+        self.assertEqual(hashlib.sha256(page.encode()).digest(), hashlib.sha256(expected.encode()).digest())
 
     def test_search_metadata_tracks_available_platforms(self):
         build.apply_release(self.site, release("v0.1.15", "mac", "windows"))

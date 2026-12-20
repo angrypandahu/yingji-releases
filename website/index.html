@@ -1,16 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>影记视频笔记官网｜把收藏的视频转成图文笔记 · 电脑版下载</title>
-<meta name="description" content="影记是一款电脑端视频笔记工具。同步抖音、小红书、B 站收藏，按标题找回教程，在电脑上转写视频，搭配自己的 AI 助手整理步骤和配图。支持 Mac（Apple Silicon）和 Windows x64。">
+<meta name="referrer" content="no-referrer">
+<title>影记视频笔记官网｜收藏视频、飞书收链接，自动整理图文笔记</title>
+<meta name="description" content="影记是一款电脑端视频笔记工具，可定时同步抖音、小红书、B 站新收藏，也能从飞书接收视频或公众号文章链接。视频在电脑上转写，搭配自己的 AI 助手整理出带截图的 Markdown 笔记，可上传到飞书文档。支持 Mac（Apple Silicon）和 Windows x64。">
 <link rel="canonical" href="https://jingshenkeji.cn/">
-<meta name="baidu-site-verification" content="codeva-7cBmFTiVl8" />
+<meta name="baidu-site-verification" content="codeva-7cBmFTiVl8">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jingshenkeji.cn/">
-<meta property="og:title" content="影记视频笔记官网 · 电脑版下载">
-<meta property="og:description" content="把收藏的视频整理成图文笔记，在电脑上找回需要的那一步。">
+<meta property="og:title" content="影记视频笔记官网 · 你只管收藏，影记帮你整理">
+<meta property="og:description" content="发条链接或定时同步收藏。视频留在电脑，重点和原片截图整理成笔记。">
 <meta property="og:image" content="https://yj.jingshenkeji.cn/icon.png">
 <script type="application/ld+json">
 {
@@ -23,157 +24,878 @@
   "applicationCategory": "ProductivityApplication",
   "operatingSystem": ["macOS (Apple Silicon)", "Windows x64"],
   "inLanguage": "zh-CN",
-  "description": "同步视频收藏，在电脑上转写视频，搭配自己的 AI 助手将教程整理成图文笔记。"
+  "description": "定时同步收藏或从飞书接收链接，在本机转写视频，配合自己的 AI 助手整理图文笔记。"
 }
 </script>
-<link rel="icon" href="https://yj.jingshenkeji.cn/icon.png">
+<link rel="icon" href="https://yj.jingshenkeji.cn/yingji-web-cf5e906ca23d-icon.png">
 <style>
-*{box-sizing:border-box}html{scroll-padding-top:80px}body{margin:0;color:#262721;background:#faf9f4;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
-:root{--line:#deded3;--dim:#606257;--accent:#ae411b}
-a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #2674dc;outline-offset:4px}
-.wrap{width:min(1110px,90%);margin:auto}header{position:sticky;top:0;background:#faf9f4f5;z-index:3;border-bottom:1px solid var(--line)}
-.bar,nav,.brand,.buttons,.paperhead,footer{display:flex;align-items:center;gap:22px}.bar,.paperhead,footer{justify-content:space-between}.bar{height:70px}.brand{font-weight:750;font-size:21px;gap:10px}.brand img{width:33px;border-radius:9px}
-nav,.small,footer{font-size:14px}nav a,.brand,.btn{text-decoration:none}nav a:hover,footer a:hover{color:var(--accent)}
-.btn{background:#24261f;color:white;display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:10px;font-weight:600;border:0;gap:16px}.btn:hover{background:#44463f;color:white}nav .btn{padding:7px 17px}.light{color:#27271f;background:transparent;border:1px solid #a5a697}
-section{padding:76px 0;border-bottom:1px solid var(--line)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.hero{padding:72px 0 85px}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,4.65vw,66px);line-height:1.23;letter-spacing:-.045em}h1 span{position:relative;white-space:nowrap}h1 span:after{content:"";position:absolute;background:#ffbc67;height:.19em;bottom:.04em;left:0;right:0;transform:rotate(-1.4deg);z-index:-1;border-radius:60% 30%}
-h2{font-size:clamp(27px,3vw,41px);letter-spacing:-.03em;line-height:1.35}p{margin:18px 0;color:var(--dim)}.hero p{max-width:465px;font-size:18px}.label{font-size:14px;letter-spacing:.07em;font-weight:650;color:var(--accent);margin-bottom:16px}
-.buttons{gap:12px;flex-wrap:wrap;margin:26px 0 13px}.small{color:var(--dim)}.paper{background:white;position:relative;border-radius:8px;box-shadow:0 20px 44px #503e2217,0 2px 5px #38231210;padding:27px 32px;border:1px solid #e5e1d6}
-.paper:before{content:"";position:absolute;inset:0 -5px -4px -3px;background:#f1e4ca;border-radius:8px;transform:rotate(3deg);z-index:-1}
-.paperhead{font-size:13px;color:#716e61;border-bottom:1px solid #eeeae1;padding-bottom:12px}.paper h3{font-family:"Songti SC",serif;font-size:25px;margin:16px 0 9px}.paper p{font-size:15px;margin:8px 0 15px}
-.shot{width:100%;aspect-ratio:3.23;overflow:hidden;border-radius:4px;margin-bottom:14px}.shot img{width:111%;margin:-65.4% 0 0 -5%;display:block}
-.text{border:0;padding:0;background:none;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:4px}
-.media{position:relative;border:1px solid var(--line);padding:0;display:block;width:100%;background:#f1efe6;border-radius:12px;overflow:hidden;min-height:100px}.media img{display:block;width:100%;height:auto}.media span{display:block;padding:12px;background:white}
-dialog{padding:12px;border-radius:12px;border:none;max-width:min(96%,1080px);max-height:93dvh}dialog::backdrop{background:#171912b8}dialog img{display:block;max-width:100%;margin:auto}dialog button{display:block;margin:0 0 10px auto}
-details{padding:18px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}footer{padding:25px 0 50px;flex-wrap:wrap}.links{display:flex;gap:14px;flex-wrap:wrap}#install .btn{font-size:16px}#install .small{max-width:760px}#install h2{margin:0 0 16px}
-@media(max-width:850px){.pair{grid-template-columns:1fr;gap:30px}.hero{padding:36px 0 46px}h1{font-size:clamp(35px,9.5vw,54px)}.hero p{font-size:16px;margin:14px 0}.paper{padding:18px 20px}.paper p{font-size:14px}.paper h3{font-size:21px;margin:10px 0}.bar{height:58px}.bar nav a:not(.btn){display:none}.buttons{margin:18px 0 10px;gap:10px}.btn{padding:10px 15px;gap:8px}.label{margin-bottom:9px}.small{font-size:13px}section{padding:42px 0}.media{order:2}#install .btn{width:100%}footer{gap:10px}.brand{font-size:18px}}
-.transfer{display:none}.transfer .btn{width:100%;gap:10px;min-height:50px}
-.transfer .btn:disabled{opacity:.7;cursor:wait}.transfer .small{display:block;line-height:1.6;margin-top:9px}
-.transfer input{width:100%;font:inherit;border-radius:7px;padding:8px;margin-top:8px;background:white;color:inherit;border:1px solid #978e7e}
-.transfer [role=status]:not(:empty){color:var(--accent);font-weight:600}
-.transfer [role=status]:not(:empty)+span{display:none}
-#install .buttons{margin-top:18px}#install .btn{min-height:50px}
-@media(max-width:850px),(pointer:coarse) and (hover:none){
-  .transfer{display:block;max-width:465px;margin:20px 0 12px}
-  .hero .buttons,.hero .requirements{display:none}
-  #install .buttons{margin:0 0 18px}
-  #install .transfer{margin-bottom:24px}
-  .packages{padding-top:18px;border-top:1px solid var(--line)}
-  .packages .btn,.packages .btn:hover{color:#292b23;background:transparent;border:1px solid #aaa999}
+/* ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE. */
+/* 影记官网设计稿 · 沿用已确认的纸张、墨色与暖白。 */
+:root{
+  --page:#faf9f4;--ink:#262721;--text:#55584f;--muted:#626459;--line:#deddd2;
+  --accent:#ad3d16;--wash:#f9eedc;--key:#ffbb65;
+  --rust:brightness(0) saturate(100%) invert(28%) sepia(44%) saturate(3950%) hue-rotate(355deg) brightness(84%) contrast(89%);
+  --header:70px;
 }
-[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--header) + 14px);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--page);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{color:inherit;font:inherit}
+button,summary,.action{cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;padding:0}
+a,button,summary{transition:color .16s,background-color .16s,border-color .16s,box-shadow .16s}
+:focus-visible{outline:3px solid #b34b22;outline-offset:4px}
+[hidden],.no-js .pager,.no-js .copy,.mobile-only,.menu.icon-button{display:none!important}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.32;font-weight:720}
+h2{font-size:clamp(31px,3.05vw,40px);letter-spacing:-.035em}
+h3{font-size:21px;letter-spacing:-.025em}
+.wrap{width:min(1110px,88%);margin-inline:auto}
+.fine{color:var(--muted);font-size:14px;line-height:1.75}
+.lead{color:var(--text);font-size:18px;line-height:1.8}
+.eyebrow{color:var(--accent);font-weight:660;letter-spacing:.07em;font-size:14px;line-height:1.5;margin-bottom:16px}
+.eyebrow span{margin:0 16px}
+.ic{width:1.17em;height:1.17em;flex:none}
+.play{width:.93em;height:.93em}
+.text-link,.paper-head>span,.up{display:inline-flex;align-items:center;gap:6px}
+.text-link{color:var(--accent);font-weight:630;font-size:15px;min-height:36px}
+.text-link .ic{filter:var(--rust)}
+.actions,.pager{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:16px;font-weight:650;line-height:1.4;min-height:52px;padding:12px 23px;border:1px solid var(--ink);background:var(--ink);color:white;border-radius:10px;white-space:nowrap}
+.action:not(.outline) .ic,.time-stamp .ic{filter:brightness(0) invert(1)}
+.action.small{min-height:38px;font-size:14px;padding:7px 16px;gap:6px}
+.action.outline{background:transparent;border-color:#a7a796;color:var(--ink)}
+.action:disabled{opacity:.65;cursor:progress}
+.icon-button{height:40px;width:40px;display:grid;place-items:center;flex:none;border:1px solid var(--line);border-radius:50%}
+.skip{position:fixed;top:6px;left:6px;transform:translateY(-200%);z-index:20;padding:8px;background:white}
+.skip:focus{transform:none}
+.mast{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);background:var(--page)}
+.bar,.brand,nav,.footer-links{display:flex;align-items:center}
+.bar{min-height:var(--header);gap:26px}
+.brand{font-size:22px;font-weight:750;gap:9px;margin-right:auto}
+nav{gap:26px;font-size:15px;font-weight:500}
+nav a{padding:8px 0}
+.hero,.installation,.questions,.workbench{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:7%}
+.hero{padding-block:68px 76px}
+h1{font-size:clamp(50px,4.94vw,65px);line-height:1.23;letter-spacing:-.04em;font-weight:770}
+h1 em{font-style:normal;position:relative;isolation:isolate}
+h1 em:before{content:"";background:var(--key);position:absolute;inset:auto -.06em .06em -.05em;height:.17em;z-index:-1;border-radius:62% 40% 45% 40%;transform:rotate(-2deg)}
+.intro .eyebrow{margin-bottom:18px}
+.intro .lead{margin:22px 0 28px;max-width:27em;text-wrap:balance}
+.intro .fine,.handoff .fine{margin-top:13px}
+@media(min-width:1100px){.intro .lead span{display:block}}
+.image-error{display:flex;align-items:center;justify-content:center;flex:none;background:#f0ede4;color:var(--accent);font-size:14px;cursor:pointer;text-align:center}
+.image-error.big{width:100%;aspect-ratio:2.07;border-radius:6px}
+.image-error.mini{width:25%;min-height:64px;border-radius:4px;font-size:12px;padding:4px}
+.scene:has(img[hidden]){display:none}
+.handoff input{border:1px solid #9d9482;background:white;margin-top:10px;width:100%;padding:10px 8px;border-radius:7px;font-size:16px}
+.paper{position:relative;isolation:isolate;padding:20px 29px 22px}
+.paper:before,.paper:after{position:absolute;content:"";inset:0;border-radius:10px;pointer-events:none}
+.paper:before{background:#f1e4ca;transform:rotate(3deg);z-index:-2}
+.paper:after{border:1px solid #e3e0d6;box-shadow:0 20px 46px #5e4c2917,0 2px 5px #5e4c2912;background:white;z-index:-1}
+.paper-head,.caption,.section-heading,.paper-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.paper-head{font-size:14px;font-weight:580;color:#6d685a;border-bottom:1px solid #ebe7dc;padding-bottom:11px}
+.paper-head>span .ic{opacity:.7}
+.paper-head .text-link{font-size:14px;gap:3px}
+.paper h2{font:700 27px/1.4 "Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;letter-spacing:.012em;margin:17px 0 12px}
+.scene{display:block;position:relative;border-radius:6px;overflow:hidden;background:#181924}
+.scene>img{width:100%;aspect-ratio:2.07;object-fit:cover}
+.scene>img#hero-frame[src$="note-01.jpg"]{object-fit:contain;background:#0e121b}
+.time-stamp{display:flex;align-items:center;gap:5px;position:absolute;bottom:12px;left:12px;color:white;background:#05070bd6;box-shadow:inset 0 0 0 1px #fff4;line-height:1;padding:8px 10px;font:600 13px/1.1 ui-monospace,monospace;border-radius:6px}
+.paper-foot{margin-top:16px;position:relative;align-items:flex-start}
+.paper-foot h3{font-size:18px;line-height:29px;max-width:calc(100% - 95px)}
+.paper-foot p{font-size:16px;line-height:1.62;color:var(--text);margin-top:7px;min-height:3.24em}
+.pager{position:absolute;right:0;top:-4px;gap:8px}
+.pager button{width:36px;height:36px}
+.block,footer{border-top:1px solid var(--line);padding-block:72px 82px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);margin-top:43px;margin-inline:-2.55%}
+.features article{display:flex;flex-direction:column;padding:0 10%;border-left:1px solid var(--line);scroll-margin-top:18px}
+.features article:first-child{border:0}
+.feature-icon{width:28px;height:28px;margin-bottom:17px}
+.features p{text-wrap:balance;color:var(--text);line-height:1.82;font-size:16px;margin:12px 0 15px}
+.features .text-link{margin-top:auto;align-self:flex-start;font-size:14px}
+.section-heading{align-items:flex-end}
+.get-note{gap:7px}
+.get-note span{color:var(--muted);font-size:13px;font-weight:450;margin-left:4px}
+.comparison>.lead{margin:12px 0 32px;font-size:17px}
+.workbench{grid-template-columns:1.08fr 1fr;gap:4.3%;align-items:start}
+.player{position:relative;border-radius:9px;overflow:hidden;background:#101118;isolation:isolate}
+video{width:100%;aspect-ratio:16/9;background:#101118;color:white;object-fit:contain}
+.media-state{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;color:white;background:#101118df;text-align:center;padding:10px}
+.media-state.loading{pointer-events:none;background:#0a0a0a40;font-size:14px}
+.media-state a{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.media-state button{border-color:#fff8;min-height:38px;font-size:14px;padding:7px 12px}
+.caption{font-size:14px;color:var(--muted);margin-top:12px}
+.caption span:first-child{font-weight:630;color:var(--ink)}
+.transcript{display:flex;flex-direction:column;gap:5px}
+.note-heading{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.note-heading span{font-size:17px;font-weight:670;flex:none}
+.note-heading small{color:var(--muted);font-size:14px}
+.cue{display:flex;align-items:center;gap:15px;padding:13px;border-radius:9px;border:1px solid transparent}
+.cue[aria-current]{background:var(--wash);border-color:#e2c9a5}
+.cue strong{display:flex;gap:10px;align-items:center;font-size:17px;font-weight:660;line-height:1.5}
+.cue time,.tracks time{font:600 14px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;color:var(--accent)}
+.cue time{border-bottom:1px solid #ce926e}
+.still{width:24%;object-fit:cover;border-radius:4px;flex:none;aspect-ratio:16/9}
+.description{display:block;font-size:15px;line-height:1.6;color:var(--text);margin-top:4px}
+.note-info{margin-top:18px}
+.installation .lead{margin-top:16px;font-size:17px;text-wrap:pretty}
+.nowrap{white-space:nowrap}
+@media(min-width:373px){.installation .lead span:last-child{display:block}}
+.get .action{flex:1;padding-inline:13px}
+.releases{display:grid;gap:8px;margin-top:20px}
+.releases p{display:flex;align-items:center;gap:9px;font-size:14px}
+.releases a{display:inline-flex;align-items:center;gap:2px;min-width:47%;color:var(--ink);text-decoration:underline;text-decoration-color:#aaa995;text-underline-offset:4px}
+.releases .ic{width:14px}
+.questions{grid-template-columns:36% 1fr;align-items:start;gap:7%}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;font-size:18px;font-weight:640;padding:20px 35px 20px 0;position:relative;line-height:1.55}
+details:first-child summary{padding-top:0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:3px;bottom:23px;width:20px;height:20px;background:center/contain no-repeat url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNoZXZyb24tZG93biIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Im02IDkgNiA2IDYtNiI+PC9wYXRoPjwvc3ZnPgo=)}
+details[open] summary:after{transform:rotate(180deg)}
+details p{padding:0 30px 22px 0;color:var(--text)}
+footer.wrap{padding-block:30px 38px}
+.footer-links{font-size:14px;gap:22px}
+.footer-links span{margin-right:auto}
+.consent{margin-top:20px;font-size:13px}
+.consent label{display:inline-flex;align-items:center;gap:7px;color:var(--ink);margin-right:7px;cursor:pointer}
+input[type=checkbox]{accent-color:var(--ink);margin:0;width:15px;height:15px}
+#stats-state{color:var(--accent)}
+
+html:has(dialog[open]){overflow:hidden}
+dialog{border:none;color:var(--ink);padding:0;background:var(--page);border-radius:14px;max-height:94dvh;max-width:94vw;box-shadow:0 20px 120px #0d0a0550}
+dialog::backdrop{background:#171814b8;backdrop-filter:blur(5px)}
+.film-grid{display:grid;grid-template-columns:min(44vw,43dvh,410px) min(41vw,316px);position:relative;align-items:center}
+.film-grid .player{border-radius:0}
+#recording{aspect-ratio:9/16}
+.close{position:absolute;top:14px;right:14px;z-index:2;width:36px;height:36px;background:var(--page)}
+.chapters{padding:52px 28px 24px}
+.chapters h2{font-size:29px}
+.chapters .eyebrow{margin-bottom:9px}
+.tracks{display:flex;flex-direction:column;margin:25px 0 18px}
+.tracks button{padding:12px 8px;text-align:left;font-size:16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:15px}
+.tracks [aria-current]{background:var(--wash);font-weight:620}
+.chapters .fine{font-size:13px}
+
+@media(hover:hover){
+  nav a:hover,.footer-links a:hover,summary:hover,.releases a:hover{color:var(--accent)}
+  .action:not(:disabled):hover{background:#42443b;box-shadow:0 3px 8px #17170c1a}
+  .action.outline:hover,.icon-button:hover{background:#f4ecd9;border-color:#95866b}
+  .text-link:hover{text-decoration:underline;text-underline-offset:5px}
+  .scene:hover .time-stamp{background:var(--accent)}
+  .cue:not([aria-current]):hover,.tracks button:hover{background:#f3f0e8}
+}
+@media(max-width:1120px){
+  .wrap{width:90%}
+  .hero,.installation{gap:5%;grid-template-columns:.95fr 1.05fr}
+  .hero{padding-block:58px 66px}
+  .paper{padding:19px 23px 21px}
+  .lead{font-size:17px}
+  .features{margin-inline:-2%}
+  .features article{padding-inline:8%}
+  .features h3{font-size:19px}
+  .workbench{grid-template-columns:1fr 1fr;gap:3%}
+  .cue{gap:11px;padding:10px}
+  .cue strong{font-size:16px}
+  .description,.note-heading small,.releases p{font-size:14px}
+  .releases p{flex-wrap:wrap;gap:3px}
+  .releases a{min-width:unset;margin-right:7px}
+  .note-heading small{font-size:13px}
+  .note-heading{gap:8px}
+  .packages .action{padding-inline:8px;font-size:15px}
+}
+@media(max-width:970px){
+  .bar,nav{gap:19px}
+  .intro .lead{font-size:16px;margin:18px 0 21px}
+  .hero{gap:4%;grid-template-columns:.94fr 1.06fr}
+  h1{font-size:5.1vw}
+  .action{padding-inline:16px;font-size:15px;min-height:48px}
+  .paper h2{font-size:23px}
+  .paper-foot p{font-size:15px}
+  .paper{padding:15px 19px 18px}
+  .block{padding-block:56px}
+  .features{grid-template-columns:1fr 1fr;row-gap:34px;margin:34px -3.5% 0}
+  .features article{padding-inline:6.6%}
+  .features article:nth-child(3){border:0}
+  .features p{margin:8px 0}
+  .workbench,.installation,.questions{grid-template-columns:1fr;gap:28px}
+  .theatre,.transcript{width:100%;max-width:680px;margin-inline:auto}
+  .transcript .still{width:108px}
+  .note-heading,.cue{gap:18px}
+  .note-heading small,.description{font-size:15px}
+  .get .action{flex:0 1 244px}
+  .releases a{min-width:199px}
+  .questions details:first-child{border-top:1px solid var(--line)}
+  .questions details:first-child summary{padding-top:20px}
+  .features h3{font-size:21px}
+  .chapters{padding-inline:22px}
+}
+@media(max-width:760px){
+  :root{--header:58px}
+  .wrap{width:min(90%,560px)}
+  .bar{gap:13px}
+  .brand{font-size:19px;gap:7px}
+  .brand img{width:34px}
+  .action.small{font-size:13px;padding:7px 12px;min-height:36px}
+  nav{display:none;position:absolute;top:100%;background:var(--page);width:100%;left:0;border-block:1px solid var(--line);box-shadow:0 18px 24px #34261012;padding:7px 5%;justify-content:space-between;gap:4px;font-size:15px}
+  .show-menu nav{display:flex}
+  .menu.icon-button{display:grid!important;border:none;width:36px;font-size:20px;margin-right:-5px}
+  .no-js button.menu{display:none!important}
+  .hero{padding:34px 0 50px;grid-template-columns:1fr;gap:35px}
+  .intro .eyebrow{margin-bottom:11px}
+  h1{font-size:clamp(36px,10.55vw,54px);line-height:1.22;letter-spacing:-.04em}
+  .eyebrow{font-size:13px;margin-bottom:10px}
+  .eyebrow span{margin:0 12px}
+  .intro .lead{margin:15px 0 20px;max-width:none;line-height:1.75}
+  .intro .fine,.handoff .fine{margin-top:10px;font-size:13px}
+  .intro .actions{display:grid;grid-template-columns:1.33fr 1fr;gap:9px}
+  .action{padding-inline:10px;font-size:15px;gap:7px;min-height:49px}
+  .paper{padding:15px 20px 21px}
+  .paper-head,.paper-head .text-link{font-size:13px}
+  .paper-head{padding-bottom:7px}
+  .paper h2{font-size:22px;margin:13px 0 12px}
+  .paper-foot{margin-top:15px}
+  .paper-foot h3{font-size:17px}
+  .paper-foot p{font-size:15px;margin-top:7px;min-height:2.9em}
+  .time-stamp{font-size:12px;bottom:9px;left:9px}
+  .pager{top:-5px}
+  .pager button{width:39px;height:39px}
+  .block{padding-block:46px 50px}
+  h2{font-size:clamp(26px,6.9vw,34px)}
+  .features{margin:27px 0 0;gap:0;grid-template-columns:1fr}
+  .features article{position:relative;border:0;padding:23px 0 17px 42px}
+  .features article+article{border-top:1px solid var(--line)}
+  .features article:first-child{padding-top:0}
+  .features article:last-child{padding-bottom:0}
+  .feature-icon{position:absolute;left:1px;width:25px;height:25px}
+  .features h3{font-size:19px}
+  .features p{font-size:15px;line-height:1.75;margin:7px 0 4px}
+  .comparison{display:flex;flex-direction:column}
+  .section-heading{display:contents}
+  .get-note{order:2;align-self:start;margin-top:24px}
+  .note-info{order:3;font-size:13px;margin-top:4px}
+  .comparison>.lead,.installation .lead{font-size:16px;line-height:1.75;margin:12px 0 20px}
+  .workbench{gap:20px}
+  .caption{font-size:13px;gap:6px;margin-top:8px}
+  .note-heading{display:none}
+  .transcript{gap:4px}
+  .cue{gap:11px;padding:11px 8px}
+  .cue strong{gap:9px;font-size:16px}
+  .cue time{font-size:13px}
+  .transcript .still{width:26%}
+  .description{font-size:14px;line-height:1.55}
+  .installation{gap:0}
+  .get .action{flex:1;font-size:14px}
+  .handoff .action{width:100%;font-size:16px}
+  .releases{gap:12px;margin-top:20px}
+  .releases p{display:block;font-size:13px}
+  .releases a{display:flex;min-width:unset;min-height:32px;font-size:14px}
+  .questions{gap:20px}
+  summary{font-size:16px}
+  details p{font-size:15px;padding-right:6px}
+  .footer-links{gap:17px;flex-wrap:wrap;font-size:13px}
+  .consent{margin-top:16px}
+}
+@media(max-width:850px),(pointer:coarse) and (hover:none){
+  .mobile-only{display:block!important}
+  button.mobile-only{display:inline-flex!important}
+  .no-js button.copy,.no-js .mobile-only.handoff,html:not(.no-js) .desktop-only{display:none!important}
+  .packages{padding-top:20px;margin-top:23px;border-top:1px solid var(--line);gap:10px}
+  .packages .action{font-size:14px;background:transparent;border:1px solid #b4b2a2;padding:10px 9px;color:var(--ink);min-height:44px;gap:4px}
+  .packages .action .ic{display:none}
+  .packages .action:hover{color:var(--ink);background:#f1eee6}
+  .handoff input{max-width:490px}
+  .no-js .intro .actions{grid-template-columns:1fr 1fr}
+}
+@media(min-width:761px) and (max-width:850px){
+  .intro .action{font-size:14px;gap:5px;padding-inline:10px}
+  .intro .actions{gap:7px}
+}
+@media(max-width:374px){
+  .intro .action{font-size:clamp(12.5px,4vw,14px);padding-inline:5px;gap:4px}
+  .intro .actions{gap:6px}
+  .packages .action{font-size:13px;padding-inline:5px}
+  .get .packages{gap:6px}
+  .paper{padding-inline:15px}
+  .pager{gap:4px}
+  .pager button{width:36px;height:36px}
+  .hero{padding-top:28px;gap:30px}
+  .paper-foot h3{max-width:calc(100% - 78px);font-size:16px}
+  .paper h2{font-size:20px}
+  .paper-foot p{font-size:14px}
+  .caption{font-size:12px}
+  .footer-links span{width:100%}
+  .up{margin-left:auto}
+  .cue{padding-inline:6px;gap:9px}
+  .cue strong{font-size:14px}
+  .cue time{font-size:12px}
+  .description{font-size:13px}
+  h2{font-size:23px}
+}
+@media(max-height:710px) and (max-width:440px){
+  .hero{padding-top:23px;gap:26px}
+  h1{font-size:clamp(33px,9.5vw,40px)}
+  .intro .eyebrow{margin-bottom:8px}
+  .intro .lead{font-size:15px;line-height:1.65;margin:12px 0 16px}
+  .paper{padding-top:11px}
+  .paper h2{margin-block:10px}
+  .intro .fine{margin-top:7px}
+}
+@media(max-width:680px) and (orientation:portrait){
+  .film-grid{grid-template-columns:1fr;width:min(92vw,420px);padding:0;justify-items:center}
+  .film-grid .player{width:min(100%,42dvh)}
+  .film-grid:before{position:absolute;content:"";inset:0 0 auto;height:min(163.55vw,746.67px,74.67dvh);background:#101118}
+  .close{top:9px;right:9px}
+  .chapters{padding:12px 16px 14px}
+  .chapters .eyebrow,.chapters h2,.tracks{display:none}
+  .chapters .fine{font-size:12px;line-height:1.6}
+}
+@media(max-height:630px) and (orientation:landscape){
+  dialog{max-width:99vw}
+  .film-grid{grid-template-columns:min(40vw,51dvh) min(54vw,350px)}
+  .chapters{padding:12px 22px}
+  .chapters h2{font-size:19px}
+  .tracks{margin:9px 0}
+  .tracks button{font-size:14px;padding:5px 8px}
+  .chapters .eyebrow{display:none}
+  .chapters .fine{font-size:12px;line-height:1.46}
+  .close{top:6px;right:7px;width:31px;height:31px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body id="top">
-<header><div class="wrap bar"><a class="brand" href="#top"><img src="https://yj.jingshenkeji.cn/icon.png" alt="">影记</a><nav><a href="#collections">收藏同步</a><a href="#demo">飞书实录</a><a href="#faq">常见问题</a><a class="btn" href="#install">电脑版下载 ↓</a></nav></div></header>
-<main class="wrap">
-<section class="hero pair">
-<div>
-<div class="label">影记视频笔记　/　电脑版</div>
-<h1>把收藏的视频<br>整理成<span>图文笔记</span></h1>
-<p>抖音、小红书、B 站收藏的教程，按标题就能找回。影记把关键步骤和对应画面放在一起，翻开笔记就能接着做。</p>
-<div class="buttons"><a class="btn" href="#install">下载影记 ↓</a><a class="btn light" href="#collections">看收藏同步</a></div>
-<div class="small requirements">电脑本地转写 · 整理需自备 AI 助手 · 飞书可选</div>
-<div class="transfer">
-<button hidden class="btn" id="copy" aria-describedby="copied"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>复制电脑下载链接</button>
-<div class="small"><span id="copied" role="status"></span><span hidden>把链接发给自己，在电脑上打开下载安装。</span></div>
-<input hidden readonly aria-label="电脑下载链接">
-<noscript>请复制下方链接，发给自己，在电脑上打开。<br><strong>https://jingshenkeji.cn/#install</strong></noscript>
-</div>
-</div>
-<article class="paper">
-<div class="paperhead"><strong>笔记摘录</strong><span>传统工艺　/　制糖</span></div>
-<h3>黄泥淋糖法：从甘蔗到白糖</h3>
-<div class="shot"><img src="https://yj.jingshenkeji.cn/feishu-note.png" alt="笔记中的制糖现场画面"></div>
-<strong>第一步　取汁与澄清</strong>
-<p>将甘蔗压榨成汁，加入草木灰中和酸性并促进杂质沉淀，撇去浮沫后用纱布多次过滤。</p>
-<button class="text" data-image="https://yj.jingshenkeji.cn/feishu-note.png">放大看原始笔记截图 ↗</button>
-</article>
-</section>
-<section class="pair" id="collections">
-<div><div class="label">收藏同步</div><h2>只记得几个字，<br>怎么找回收藏的教程？</h2>
-<p>连接来源账号，在影记的「收藏夹」点「检查新增」。比如想重看制糖的步骤，输入标题里的「黄泥」，就能找到《黄泥淋糖法》。选中视频整理成笔记，也可以设定每天自动整理新增收藏。</p><p class="small">定时任务首次扫描只登记已有作品，之后才会自动整理新增视频。处理时电脑需要开机，影记需要运行。</p><a href="#install">下载桌面版 ↓</a></div>
-<button class="media" data-image="https://yj.jingshenkeji.cn/collections.gif"><img loading="lazy" src="https://yj.jingshenkeji.cn/collections.gif" alt="在抖音点收藏，在影记检查新增"><span>放大看收藏同步实录 ↗</span></button>
-</section>
-<section class="pair" id="demo">
-<button class="media" data-image="https://yj.jingshenkeji.cn/feishu-chat.gif"><img loading="lazy" src="https://yj.jingshenkeji.cn/feishu-chat.gif" alt="飞书发送视频与收到文档的过程"><span>放大看飞书实录 · 等待已省略 ↗</span></button>
-<div><div class="label">飞书可选</div><h2>发链接的地方，<br>也是收笔记的地方</h2><p>授权飞书，选择「整理并发布飞书」并打开回执。往影记助手私聊发一条视频链接，处理完成后就能在原对话里打开笔记。</p><p class="small">不用飞书也可以。Markdown 文件和配图保存在你选的电脑目录。</p></div>
-</section>
-<section id="install"><h2>下载影记电脑版</h2>
-<p>在电脑上安装，按向导准备本地转写模型，连接自己的 AI 助手。<br>先整理一条视频，再设置定时任务。</p>
-<div class="transfer">
-<button hidden class="btn" id="copy-install" aria-describedby="copied-install"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>复制电脑下载链接</button>
-<div class="small"><span id="copied-install" role="status"></span><span hidden>把链接发给自己，在电脑上打开下载安装。</span></div>
-<input hidden readonly aria-label="电脑下载链接">
-<noscript>请复制下方链接，发给自己，在电脑上打开。<br><strong>https://jingshenkeji.cn/#install</strong></noscript>
-</div>
-<div class="packages">
-<div class="buttons"><a class="btn" id="download" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-macOS-arm64.dmg" download>下载 Mac 版 · 176MB</a><a class="btn" id="download-windows" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-Windows-x64.exe" download>下载 Windows 版 · 146MB</a></div>
-<div class="small">Mac Apple Silicon v0.1.15 · 临时签名，未经 Apple 公证<br>Windows x64 v0.1.15 · 安装包未使用代码签名证书</div>
-<p class="small links"><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Mac v0.1.15 发行说明与校验文件</a><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Windows v0.1.15 发行说明与校验文件</a></p>
-</div>
-</section>
-<section id="faq"><h2>安装前你可能想知道</h2>
-<details><summary>影记能装在手机上吗？</summary><p>目前提供 Mac（Apple Silicon）和 Windows x64 电脑版。用手机打开官网时，复制电脑下载链接，粘贴到微信「文件传输助手」发给自己，再用电脑打开。安装后也可以在手机上照常收藏视频。</p></details>
-<details open><summary>需要准备什么？会有额外费用吗？</summary><p>需要一台受支持的电脑、存放视频和模型的空间，以及可用的整理助手，例如 Codex 或 Claude Code。助手的订阅或调用费用由对应服务决定。</p></details>
-<details><summary>哪些内容留在本地？</summary><p>视频转写在电脑上完成。整理时，所选助手需要处理转写等任务内容。启用飞书发布后，文档和配图会发送至你授权的飞书目录。</p></details>
-<details><summary>发给飞书后没有收到笔记怎么办？</summary><p>确认电脑已唤醒、影记正在运行、发布和回执都已开启。在「处理任务」里找到原消息，恢复来源登录或助手连接后，点「继续原收件」。</p></details>
-<details><summary>支持公众号文章和旧资料库吗？</summary><p>在「设置 → 集成」开启公众号文章接收后，可在飞书私聊发送文章链接。升级后如找不到原资料库，可重新定位原目录。</p></details>
-<p class="small"><label><input type="checkbox" id="stats"> 参与官网使用统计</label> · 勾选后将每日随机编号、渠道、访问与下载点击发送给影记。统计仅保存编号的每日摘要及事件，保留 30 天。取消即可停止后续发送。<span id="stats-state" role="status"></span></p>
-</section>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="影记首页"><img src="https://yj.jingshenkeji.cn/yingji-web-cf5e906ca23d-icon.png" width="36" height="36" alt="">影记</a>
+    <nav aria-label="主导航" id="navigation">
+      <a href="#features">主要功能</a><a href="#compare">原片对照</a><a href="#faq">常见问题</a>
+    </nav>
+    <a class="action small" href="#install">电脑版下载<img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LWRvd24tdG8tbGluZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMiAxN1YzIj48L3BhdGg+PHBhdGggZD0ibTYgMTEgNiA2IDYtNiI+PC9wYXRoPjxwYXRoIGQ9Ik0xOSAyMUg1Ij48L3BhdGg+PC9zdmc+Cg==" alt=""></a>
+    <button class="menu icon-button" aria-label="打开导航" aria-expanded="false" aria-controls="navigation"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLW1lbnUiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNNCA1aDE2Ij48L3BhdGg+PHBhdGggZD0iTTQgMTJoMTYiPjwvcGF0aD48cGF0aCBkPSJNNCAxOWgxNiI+PC9wYXRoPjwvc3ZnPgo=" alt=""></button>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-label="影记视频笔记">
+    <div class="intro">
+      <p class="eyebrow">影记视频笔记<span>/</span>电脑版</p>
+      <h1>你只管收藏，<br>影记帮你<em>整理</em>。</h1>
+      <p class="lead">给飞书里的影记发条链接，或定时同步新收藏。<span>视频存到电脑，重点和原片截图变成图文笔记。</span></p>
+      <div class="actions">
+        <a class="action desktop-only" href="#install">下载影记<img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LWRvd24tdG8tbGluZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMiAxN1YzIj48L3BhdGg+PHBhdGggZD0ibTYgMTEgNiA2IDYtNiI+PC9wYXRoPjxwYXRoIGQ9Ik0xOSAyMUg1Ij48L3BhdGg+PC9zdmc+Cg==" alt=""></a>
+        <button class="action copy mobile-only" id="copy" aria-describedby="copied"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNvcHkiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cmVjdCB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHg9IjgiIHk9IjgiIHJ4PSIyIiByeT0iMiI+PC9yZWN0PjxwYXRoIGQ9Ik00IDE2Yy0xLjEgMC0yLS45LTItMlY0YzAtMS4xLjktMiAyLTJoMTBjMS4xIDAgMiAuOSAyIDIiPjwvcGF0aD48L3N2Zz4K" alt=""><span>复制电脑下载链接</span></button>
+        <a class="action outline" href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4" data-film="0"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt="">看 40 秒实录</a>
+      </div>
+      <noscript><p class="fine">手机上请复制此链接，在电脑上打开<br><strong>https://jingshenkeji.cn/#install</strong></p></noscript>
+      <p class="fine desktop-only">电脑本地转写 · 整理需自备 AI 助手 · 飞书可选</p>
+      <div class="handoff mobile-only">
+        <p class="fine" id="copied" role="status">把链接发给自己，在电脑上打开下载安装。</p>
+        <input hidden readonly aria-label="电脑下载链接">
+      </div>
+    </div>
+    <article class="paper" aria-label="双黑洞笔记预览">
+      <div class="paper-head">
+        <span><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWZpbGUtdGV4dCIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik02IDIyYTIgMiAwIDAgMS0yLTJWNGEyIDIgMCAwIDEgMi0yaDhhMi40IDIuNCAwIDAgMSAxLjcwNC43MDZsMy41ODggMy41ODhBMi40IDIuNCAwIDAgMSAyMCA4djEyYTIgMiAwIDAgMS0yIDJ6Ij48L3BhdGg+PHBhdGggZD0iTTE0IDJ2NWExIDEgMCAwIDAgMSAxaDUiPjwvcGF0aD48cGF0aCBkPSJNMTAgOUg4Ij48L3BhdGg+PHBhdGggZD0iTTE2IDEzSDgiPjwvcGF0aD48cGF0aCBkPSJNMTYgMTdIOCI+PC9wYXRoPjwvc3ZnPgo=" alt="">笔记摘录</span>
+        <a class="text-link" href="#compare" data-jump>对照原片<img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LXVwLXJpZ2h0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTcgN2gxMHYxMCI+PC9wYXRoPjxwYXRoIGQ9Ik03IDE3IDE3IDciPjwvcGF0aD48L3N2Zz4K" alt=""></a>
+      </div>
+      <h2>双黑洞的最后一支舞</h2>
+      <a href="#compare" class="scene" data-jump aria-label="对照原片中 00:21 的画面">
+        <img id="hero-frame" src="https://yj.jingshenkeji.cn/yingji-web-b36778ab9db3-note-02.jpg" alt="橙色与蓝色的两个黑洞彼此靠近" width="1152" height="648" fetchpriority="high">
+        <span class="time-stamp"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt=""><span id="hero-time">00:21</span></span>
+      </a>
+      <div class="paper-foot">
+        <div aria-live="polite" aria-atomic="true">
+          <h3 id="excerpt">越转越快</h3>
+          <p id="summary">两个黑洞越靠越近，环绕的速度也在加快。</p>
+        </div>
+        <div class="pager">
+          <button class="icon-button" aria-label="上一张笔记截图" data-step="-1"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNoZXZyb24tbGVmdCIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Im0xNSAxOC02LTYgNi02Ij48L3BhdGg+PC9zdmc+Cg==" alt=""></button>
+          <button class="icon-button" aria-label="下一张笔记截图" data-step="1"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNoZXZyb24tcmlnaHQiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJtOSAxOCA2LTYtNi02Ij48L3BhdGg+PC9zdmc+Cg==" alt=""></button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap block" id="features" aria-labelledby="features-title">
+    <p class="eyebrow">主要功能</p>
+    <h2 id="features-title">从一条链接，到一篇图文笔记</h2>
+    <div class="features">
+      <article id="demo">
+        <img class="feature-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXNlbmQiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNMTQuNTM2IDIxLjY4NmEuNS41IDAgMCAwIC45MzctLjAyNGw2LjUtMTlhLjQ5Ni40OTYgMCAwIDAtLjYzNS0uNjM1bC0xOSA2LjVhLjUuNSAwIDAgMC0uMDI0LjkzN2w3LjkzIDMuMThhMiAyIDAgMCAxIDEuMTEyIDEuMTF6Ij48L3BhdGg+PHBhdGggZD0ibTIxLjg1NCAyLjE0Ny0xMC45NCAxMC45MzkiPjwvcGF0aD48L3N2Zz4K" alt="">
+        <h3>飞书发链接</h3>
+        <p>私聊「影记助手」发链接，视频直接存到电脑。开启公众号接收，还能存原文和配图。</p>
+        <a class="text-link" href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4" data-film="0"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt="">00:00 看飞书收件</a>
+      </article>
+      <article id="collections">
+        <img class="feature-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNsb2NrLWFycm93LWRvd24iIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNMTIgNnY2bDIgMSI+PC9wYXRoPjxwYXRoIGQ9Ik0xMi4zMzcgMjEuOTk0YTEwIDEwIDAgMSAxIDkuNTg4LTguNzY3Ij48L3BhdGg+PHBhdGggZD0ibTE0IDE4IDQgNCA0LTQiPjwvcGF0aD48cGF0aCBkPSJNMTggMTR2OCI+PC9wYXRoPjwvc3ZnPgo=" alt="">
+        <h3>定时同步收藏</h3>
+        <p>在抖音、小红书或 B 站点一下收藏。到了设好的时间，影记会把新收藏的视频下载到电脑。</p>
+        <a class="text-link" href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4#t=13" data-film="13"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt="">00:13 看收藏同步</a>
+      </article>
+      <article>
+        <img class="feature-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWZpbGUtcGVuLWxpbmUgbHVjaWRlLWZpbGUtc2lnbmF0dXJlIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTE0LjM2NCAxMy42MzRhMiAyIDAgMCAwLS41MDYuODU0bC0uODM3IDIuODdhLjUuNSAwIDAgMCAuNjIuNjJsMi44Ny0uODM3YTIgMiAwIDAgMCAuODU0LS41MDZsNC4wMTMtNC4wMDlhMSAxIDAgMCAwLTMuMDA0LTMuMDA0eiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNC40ODcgNy44NThBMSAxIDAgMCAxIDE0IDdWMiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMCAxOS42NDVWMjBhMiAyIDAgMCAxLTIgMkg2YTIgMiAwIDAgMS0yLTJWNGEyIDIgMCAwIDEgMi0yaDhhMi40IDIuNCAwIDAgMSAxLjcwNC43MDZsMi41MTYgMi41MTYiPjwvcGF0aD48cGF0aCBkPSJNOCAxOGgxIj48L3BhdGg+PC9zdmc+Cg==" alt="">
+        <h3>视频变图文笔记</h3>
+        <p>影记提取音轨，在电脑上转成文字。你接入的 <span class="nowrap">AI 助手</span>整理重点，影记从原片截取对应画面。</p>
+        <a class="text-link" href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4#t=25.55" data-film="25.55"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt="">00:25 看转写配图</a>
+      </article>
+      <article>
+        <img class="feature-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWZvbGRlci1vcGVuIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0ibTYgMTQgMS41LTIuOUEyIDIgMCAwIDEgOS4yNCAxMEgyMGEyIDIgMCAwIDEgMS45NCAyLjVsLTEuNTQgNmEyIDIgMCAwIDEtMS45NSAxLjVINGEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMmgzLjlhMiAyIDAgMCAxIDEuNjkuOWwuODEgMS4yYTIgMiAwIDAgMCAxLjY3LjlIMThhMiAyIDAgMCAxIDIgMnYyIj48L3BhdGg+PC9zdmc+Cg==" alt="">
+        <h3>存本地，也能发飞书</h3>
+        <p>Markdown 笔记和配图留在电脑。开启发布后，还能自动上传到飞书文档。</p>
+        <a class="text-link" href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4#t=32" data-film="32"><img class="ic play" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjYyNzIxIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1wbGF5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUgNWEyIDIgMCAwIDEgMy4wMDgtMS43MjhsMTEuOTk3IDYuOTk4YTIgMiAwIDAgMSAuMDAzIDMuNDU4bC0xMiA3QTIgMiAwIDAgMSA1IDE5eiI+PC9wYXRoPjwvc3ZnPgo=" alt="">00:32 看笔记去向</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap block comparison" id="compare" aria-labelledby="compare-title">
+    <p class="eyebrow">原片对照</p>
+    <div class="section-heading">
+      <h2 id="compare-title">笔记里的图，来自哪一秒？</h2>
+      <a class="text-link get-note" href="https://yj.jingshenkeji.cn/yingji-web-0d039a3511ba-black-holes-note.zip" download="双黑洞的最后一支舞.zip"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWRvd25sb2FkIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTEyIDE1VjMiPjwvcGF0aD48cGF0aCBkPSJNMjEgMTV2NGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMnYtNCI+PC9wYXRoPjxwYXRoIGQ9Im03IDEwIDUgNSA1LTUiPjwvcGF0aD48L3N2Zz4K" alt="">下载示例笔记<span>ZIP · 16 MB</span></a>
+    </div>
+    <p class="lead">点一下笔记里的时间，原片就会停在对应画面。</p>
+    <div class="workbench">
+      <div class="theatre">
+        <div class="player">
+          <video id="original" aria-label="双黑洞的最后一支舞原片，有声" width="1280" height="720" src="https://yj.jingshenkeji.cn/yingji-web-3f360b588738-source.mp4" controls playsinline preload="none" poster="https://yj.jingshenkeji.cn/yingji-web-8fc51f8c1514-opening.jpg"></video>
+          <div class="media-state" hidden>
+            <p role="status"></p>
+            <button hidden class="action retry">重新载入原片</button>
+            <a hidden href="https://yj.jingshenkeji.cn/yingji-web-3f360b588738-source.mp4">单独打开原片</a>
+          </div>
+        </div>
+        <div class="caption"><span>双黑洞的最后一支舞</span><span>原创动画 · 00:37</span></div>
+      </div>
+      <div class="transcript" aria-label="实际生成的图文笔记">
+        <div class="note-heading"><span>图文笔记</span><small>从两圈光到一圈光，三个画面看懂这段动画。</small></div>
+        <a href="https://yj.jingshenkeji.cn/yingji-web-3f360b588738-source.mp4#t=1" class="cue" data-at="1">
+          <img class="still" width="1152" height="648" src="https://yj.jingshenkeji.cn/yingji-web-72cdccde1ffd-note-01.jpg" alt="一橙一蓝，上下环绕的两个黑洞" loading="lazy">
+          <span><strong><time datetime="PT1S">00:01</time><b>相互环绕</b></strong><span class="description">两个黑洞绕着彼此旋转。动画用橙色和蓝色标出了各自的轨迹。</span></span>
+        </a>
+        <a href="https://yj.jingshenkeji.cn/yingji-web-3f360b588738-source.mp4#t=21" class="cue" data-at="21">
+          <img class="still" width="1152" height="648" src="https://yj.jingshenkeji.cn/yingji-web-b36778ab9db3-note-02.jpg" alt="橙色与蓝色的两个黑洞彼此靠近" loading="lazy">
+          <span><strong><time datetime="PT21S">00:21</time><b>越转越快</b></strong><span class="description">两个黑洞越靠越近，环绕的速度也在加快。</span></span>
+        </a>
+        <a href="https://yj.jingshenkeji.cn/yingji-web-3f360b588738-source.mp4#t=26.633333" class="cue" data-at="26.633333333333333">
+          <img class="still" width="1152" height="648" src="https://yj.jingshenkeji.cn/yingji-web-02329d473f17-note-03.jpg" alt="蓝色与橙色交织成同一个光环" loading="lazy">
+          <span><strong><time datetime="PT26.633S">00:26</time><b>两个黑洞合并了</b></strong><span class="description">画面中央只剩下一个光环，橙色和蓝色交织在一起。</span></span>
+        </a>
+      </div>
+    </div>
+    <p class="fine note-info">解压后，打开 Markdown 文件就能读到这篇笔记。三张原图保存在随附的 assets 文件夹里。</p>
+  </section>
+
+  <section class="wrap block installation" id="install" aria-labelledby="install-title">
+    <div>
+      <p class="eyebrow">电脑版下载</p>
+      <h2 id="install-title">先拿一条收藏试试</h2>
+      <p class="lead">按向导装好转写模型，接入<span class="nowrap">自己的 AI 助手。</span><span>先整理一条视频，再设置定时同步。</span></p>
+    </div>
+    <div class="get">
+      <div class="mobile-only handoff">
+        <button class="action copy" id="copy-install" aria-describedby="copied-install"><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNvcHkiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cmVjdCB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHg9IjgiIHk9IjgiIHJ4PSIyIiByeT0iMiI+PC9yZWN0PjxwYXRoIGQ9Ik00IDE2Yy0xLjEgMC0yLS45LTItMlY0YzAtMS4xLjktMiAyLTJoMTBjMS4xIDAgMiAuOSAyIDIiPjwvcGF0aD48L3N2Zz4K" alt=""><span>复制电脑下载链接</span></button>
+        <p class="fine" id="copied-install" role="status">把链接发给自己，在电脑上打开下载安装。</p>
+        <input hidden readonly aria-label="安装区电脑下载链接">
+      </div>
+      <noscript><p class="fine">复制以下地址，在电脑上打开安装区<br><strong>https://jingshenkeji.cn/#install</strong></p></noscript>
+      <div class="actions packages">
+        <a class="action" id="download" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-macOS-arm64.dmg" download><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LWRvd24tdG8tbGluZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMiAxN1YzIj48L3BhdGg+PHBhdGggZD0ibTYgMTEgNiA2IDYtNiI+PC9wYXRoPjxwYXRoIGQ9Ik0xOSAyMUg1Ij48L3BhdGg+PC9zdmc+Cg==" alt="">Mac 版 · 176MB</a>
+        <a class="action outline" id="download-windows" href="https://yj.jingshenkeji.cn/Yingji-0.1.15-Windows-x64.exe" download><img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LWRvd24tdG8tbGluZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMiAxN1YzIj48L3BhdGg+PHBhdGggZD0ibTYgMTEgNiA2IDYtNiI+PC9wYXRoPjxwYXRoIGQ9Ik0xOSAyMUg1Ij48L3BhdGg+PC9zdmc+Cg==" alt="">Windows 版 · 146MB</a>
+      </div>
+      <div class="releases fine">
+        <p><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Mac Apple Silicon v0.1.15<img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LXVwLXJpZ2h0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTcgN2gxMHYxMCI+PC9wYXRoPjxwYXRoIGQ9Ik03IDE3IDE3IDciPjwvcGF0aD48L3N2Zz4K" alt="发行说明与校验文件"></a>临时签名，未经 Apple 公证</p>
+        <p><a href="https://github.com/angrypandahu/yingji-releases/releases/tag/v0.1.15">Windows x64 v0.1.15<img class="ic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LXVwLXJpZ2h0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTcgN2gxMHYxMCI+PC9wYXRoPjxwYXRoIGQ9Ik03IDE3IDE3IDciPjwvcGF0aD48L3N2Zz4K" alt="发行说明与校验文件"></a>安装包未使用代码签名证书</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block questions" id="faq" aria-labelledby="faq-title">
+    <div><p class="eyebrow">常见问题</p><h2 id="faq-title">安装前你可能想知道</h2></div>
+    <div>
+      <details open>
+        <summary>能装在手机上吗？支持哪些电脑？</summary>
+        <p>影记运行在 Mac（Apple Silicon）和 Windows x64 电脑上。手机上可以照常收藏、给飞书发链接。下载时，复制本站的电脑下载链接，粘贴到微信「文件传输助手」，再从电脑打开。</p>
+      </details>
+      <details>
+        <summary>使用影记会有哪些费用？</summary>
+        <p>从官网下载影记无需付款。整理图文笔记需要自备可用的 AI 助手，例如 Codex 或 Claude Code。订阅、额度和调用费用由你使用的服务决定。</p>
+      </details>
+      <details>
+        <summary>为什么需要 AI 助手？视频会传到哪里？</summary>
+        <p>影记在电脑上提取音轨、转写和截图，视频和笔记保存在本地。AI 助手负责读懂转写并整理重点，任务内容会交给你选择的助手处理。开启飞书发布后，文档和配图会发送到你授权的飞书目录。</p>
+      </details>
+      <details>
+        <summary>不用飞书也能整理吗？</summary>
+        <p>可以。直接导入本地视频，或连接来源账号后同步收藏。生成的 Markdown 文件和图片可以在电脑上打开、修改。飞书收件和发布都可选。</p>
+      </details>
+      <details>
+        <summary>第一次同步会把整个收藏夹都下载吗？</summary>
+        <p>定时任务首次扫描只登记已有作品，后续按设置处理新增收藏。想整理旧视频，可以在收藏夹里按标题查找后手动选择。处理时请保持电脑唤醒、影记运行。休眠错过检查后，下次唤醒或启动时会补查。</p>
+      </details>
+      <details>
+        <summary>公众号文章怎么收？没收到回执怎么办？</summary>
+        <p>先连接飞书，再在「设置 → 集成」开启公众号文章接收，私聊发送文章链接。要收到视频笔记，选择「整理并发布飞书」并打开回执。若任务中断，请检查电脑和影记是否在运行，恢复来源登录或助手连接后，在「处理任务」里点「继续原收件」。</p>
+      </details>
+    </div>
+  </section>
 </main>
-<footer class="wrap"><div>© 2026 旌甡电子</div><div class="links"><a href="https://github.com/angrypandahu/yingji-releases/releases">历次更新</a><a href="https://github.com/angrypandahu/yingji-releases/issues">反馈问题</a></div></footer>
-<dialog aria-label="查看实录或笔记"><button class="btn">关闭 ×</button><img alt="放大预览"></dialog>
+<footer class="wrap">
+  <div class="footer-links">
+    <span>© 2026 旌甡电子</span>
+    <a href="https://github.com/angrypandahu/yingji-releases/releases">历次更新</a>
+    <a href="https://github.com/angrypandahu/yingji-releases/issues">反馈问题</a>
+    <a href="#top" class="up">回到顶部<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFycm93LXVwIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0ibTUgMTIgNy03IDcgNyI+PC9wYXRoPjxwYXRoIGQ9Ik0xMiAxOVY1Ij48L3BhdGg+PC9zdmc+Cg==" class="ic" alt=""></a>
+  </div>
+  <div class="consent fine">
+    <label><input type="checkbox" id="stats" disabled>参与官网使用统计</label>
+    <span id="stats-info">勾选后发送每日随机编号、渠道、访问和下载点击。仅保留编号的每日摘要与事件 30 天，取消即可停止。</span>
+    <span id="stats-state" role="status"></span>
+  </div>
+</footer>
+<dialog id="film" aria-labelledby="film-title">
+  <div class="film-grid">
+    <button class="icon-button close" autofocus aria-label="关闭实录"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXgiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNMTggNiA2IDE4Ij48L3BhdGg+PHBhdGggZD0ibTYgNiAxMiAxMiI+PC9wYXRoPjwvc3ZnPgo=" class="ic" alt=""></button>
+    <div class="player">
+      <video id="recording" playsinline controls preload="none" width="1080" height="1920" poster="https://yj.jingshenkeji.cn/yingji-web-3d898f23fbe5-film.jpg" src="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4" aria-label="40 秒影记使用实录，含字幕"></video>
+      <div class="media-state" hidden>
+        <p role="status"></p>
+        <button hidden class="action retry">重新载入实录</button>
+        <a hidden href="https://yj.jingshenkeji.cn/yingji-web-5c43fc4cd96d-demo.mp4">单独打开实录</a>
+      </div>
+    </div>
+    <div class="chapters">
+      <p class="eyebrow">40 秒实录</p>
+      <h2 id="film-title">影记怎么用？</h2>
+      <div class="tracks">
+        <button data-start="0"><time>00:00</time>飞书收链接</button>
+        <button data-start="9.67"><time>00:09</time>识别公众号</button>
+        <button data-start="13"><time>00:13</time>定时同步收藏</button>
+        <button data-start="25.55"><time>00:25</time>转写与配图</button>
+        <button data-start="32"><time>00:32</time>本地与飞书</button>
+      </div>
+      <p class="fine">实录分段取自不同任务，已略去等待。双黑洞是本地笔记案例，公众号片段展示链接识别。</p>
+    </div>
+  </div>
+</dialog>
 <script>
-const channels=['xhs','bili','douyin','v2ex','group']
-const dialog=document.querySelector('dialog')
-const large=dialog.querySelector('img')
-large.onerror=()=>{large.alt='图片加载失败，请关闭后重试'}
-dialog.querySelector('button').onclick=()=>dialog.close()
-for(const button of document.querySelectorAll('[data-image]')){
-  button.onclick=()=>{dialog.querySelector('img').src=button.dataset.image;dialog.showModal()}
+'use strict'
+const find = selector => document.querySelector(selector)
+const all = selector => Array.from(document.querySelectorAll(selector))
+document.documentElement.classList.remove('no-js')
+
+// 手机导航使用同一组链接，关闭时让键盘焦点回到菜单。
+const menu = find('.menu')
+function showMenu(open) {
+  find('.mast').classList.toggle('show-menu', open)
+  menu.setAttribute('aria-expanded', String(open))
+  menu.setAttribute('aria-label', open ? '关闭导航' : '打开导航')
+  menu.firstElementChild.src = open ? 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXgiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNMTggNiA2IDE4Ij48L3BhdGg+PHBhdGggZD0ibTYgNiAxMiAxMiI+PC9wYXRoPjwvc3ZnPgo=' : 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLW1lbnUiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNNCA1aDE2Ij48L3BhdGg+PHBhdGggZD0iTTQgMTJoMTYiPjwvcGF0aD48cGF0aCBkPSJNNCAxOWgxNiI+PC9wYXRoPjwvc3ZnPgo='
 }
-for(const img of document.querySelectorAll('main img')){
-  const retry=()=>{const b=document.createElement('button');b.className='text';b.textContent='图片加载失败，点击重试';if(img.hidden)return
-    img.hidden=true;img.parentNode.before(b);b.onclick=()=>{b.remove();img.hidden=false;img.src=img.getAttribute('src')}}
-  img.onerror=retry
-  if(img.complete&&!img.naturalWidth)retry()
+menu.onclick = event => {
+  const open = menu.getAttribute('aria-expanded') !== 'true'
+  showMenu(open)
+  if (open && event.detail === 0) find('nav a').focus()
 }
-const channel=new URLSearchParams(location.search).get('src')
-const installURL='https://jingshenkeji.cn/'+(channels.includes(channel)?'?src='+channel:'')+'#install'
-for(const row of document.querySelectorAll('.transfer')){
-  const button=row.querySelector('button'), result=row.querySelector('[role=status]'), field=row.querySelector('input')
-  button.hidden=false
-  result.nextElementSibling.hidden=false
-  field.value=installURL
-  field.onclick=()=>field.select()
-  button.onclick=async()=>{
-    button.disabled=true
-    field.hidden=true
-    result.textContent='正在复制…'
-    try{
+document.addEventListener('focusin', event => {
+  if (menu.getAttribute('aria-expanded') === 'true' && !find('.mast').contains(event.target)) showMenu(false)
+})
+document.addEventListener('click', event => {
+  if (menu.getAttribute('aria-expanded') === 'true' && !menu.contains(event.target)) showMenu(false)
+})
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    showMenu(false)
+    menu.focus()
+  }
+})
+
+// 复制正式站安装区，只允许沿用已登记来源。
+const channel = new URLSearchParams(location.search).get('src')
+const channels = ['douyin', 'xhs', 'bili', 'group', 'v2ex']
+const installURL = 'https://jingshenkeji.cn/' + (channels.includes(channel) ? '?src=' + channel : '') + '#install'
+for (const button of all('.copy')) {
+  const status = document.getElementById(button.getAttribute('aria-describedby'))
+  const field = status.nextElementSibling
+  field.value = installURL
+  field.onclick = () => field.select()
+  button.onclick = async () => {
+    button.disabled = true
+    field.hidden = true
+    status.textContent = '正在复制…'
+    try {
       await navigator.clipboard.writeText(installURL)
-      result.textContent='已复制。粘贴到微信「文件传输助手」，在电脑上打开链接。'
-    }catch{
-      result.textContent='请长按复制下方链接，发给自己后在电脑上打开。'
-      field.hidden=false
+      button.firstElementChild.src = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNoZWNrIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ij48L3BhdGg+PC9zdmc+Cg=='
+      button.lastElementChild.textContent = '已复制链接'
+      status.textContent = '已复制。粘贴到微信「文件传输助手」，在电脑上打开。'
+    } catch {
+      button.firstElementChild.src = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjI3MjEiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNvcHkiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cmVjdCB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHg9IjgiIHk9IjgiIHJ4PSIyIiByeT0iMiI+PC9yZWN0PjxwYXRoIGQ9Ik00IDE2Yy0xLjEgMC0yLS45LTItMlY0YzAtMS4xLjktMiAyLTJoMTBjMS4xIDAgMiAuOSAyIDIiPjwvcGF0aD48L3N2Zz4K'
+      button.lastElementChild.textContent = '重新复制链接'
+      status.textContent = '请长按下方链接复制，发给自己后在电脑上打开。'
+      field.hidden = false
       field.focus()
       field.select()
-    }finally{button.disabled=false}
+    } finally {
+      button.disabled = false
+    }
   }
 }
-const platform=navigator.userAgentData?.platform||navigator.platform
-const mac=document.querySelector('#download'), win=document.querySelector('#download-windows')
-if(/^Win/i.test(platform))mac.before(win)
-if(/^(Win|Mac)/i.test(platform))mac.parentElement.lastElementChild.classList.add('light')
+const windows = find('#download-windows')
+if (windows && /^Win/i.test(navigator.userAgentData?.platform || navigator.platform)) {
+  const mac = find('#download')
+  mac.before(windows)
+  windows.classList.remove('outline')
+  mac.classList.add('outline')
+  const releases = find('.releases')
+  releases.prepend(releases.lastElementChild)
+}
+
+const original = find('#original')
+const recording = find('#recording')
+const film = find('#film')
+const cues = all('.cue')
+const tracks = all('[data-start]')
+const points = cues.map(row => Number(row.dataset.at))
+let previewIndex = 1
+
+function makeCurrent(list, index) {
+  list.forEach((item, i) => {
+    if (i === index) item.setAttribute('aria-current', 'true')
+    else item.removeAttribute('aria-current')
+  })
+}
+
+function showExcerpt(index) {
+  previewIndex = (index + cues.length) % cues.length
+  const cue = cues[previewIndex]
+  const still = cue.querySelector('img')
+  const time = cue.querySelector('time').textContent
+  const image = find('#hero-frame')
+  image.hidden = false
+  find('.paper .image-error')?.remove()
+  image.src = still.src
+  image.alt = still.alt
+  find('#hero-time').textContent = time
+  find('.scene').setAttribute('aria-label', '对照原片中 ' + time + ' 的画面')
+  find('#excerpt').textContent = cue.querySelector('b').textContent
+  find('#summary').textContent = cue.querySelector('.description').textContent
+}
+for (const button of all('[data-step]')) {
+  button.onclick = () => showExcerpt(previewIndex + Number(button.dataset.step))
+}
+
+// 不预载两条影片。点击章节后才加载，重试时保留用户选中的起点。
+function mediaController(video) {
+  const state = video.nextElementSibling
+  const status = state.querySelector('p')
+  const retry = state.querySelector('button')
+  const open = state.querySelector('a')
+  let target = 0
+  let autoPlay = false
+  let timer
+
+  function clear() {
+    clearTimeout(timer)
+    state.hidden = true
+  }
+  function wait() {
+    clear()
+    timer = setTimeout(() => {
+      state.classList.add('loading')
+      status.textContent = '正在载入…'
+      retry.hidden = open.hidden = true
+      state.hidden = false
+    }, 400)
+  }
+  function failed() {
+    clearTimeout(timer)
+    state.classList.remove('loading')
+    status.textContent = '暂时无法播放，请检查网络后重试。'
+    retry.hidden = open.hidden = false
+    state.hidden = false
+  }
+  function start() {
+    video.play().catch(error => {
+      if (error.name === 'NotAllowedError') clear()
+      else if (error.name !== 'AbortError') failed()
+    })
+  }
+
+  // 两条原片均由支持 Range 的 OSS 提供，浏览器按需读取所选位置。
+  function position() {
+    video.currentTime = target
+  }
+
+  function jump(seconds, play) {
+    target = seconds
+    autoPlay = play
+    video.pause()
+    if (video.readyState === 0 || video.error) {
+      wait()
+      video.preload = 'auto'
+      video.load()
+    } else {
+      clear()
+      position()
+    }
+    if (autoPlay) start()
+  }
+  video.addEventListener('loadedmetadata', position)
+  video.addEventListener('waiting', wait)
+  for (const name of ['canplay', 'playing', 'seeked']) video.addEventListener(name, clear)
+  video.addEventListener('error', failed)
+  retry.onclick = () => jump(target, autoPlay)
+  return jump
+}
+const seekOriginal = mediaController(original)
+const seekFilm = mediaController(recording)
+
+function compare(index) {
+  makeCurrent(cues, index)
+  // 取该帧内偏后 1 毫秒，避免浏览器把 26 + 19/30 舍入到前一帧。
+  seekOriginal(points[index] + .001, false)
+}
+cues.forEach((row, index) => {
+  row.onclick = event => {
+    event.preventDefault()
+    compare(index)
+    const box = original.getBoundingClientRect()
+    if (box.top < find('.mast').offsetHeight || box.bottom > innerHeight) {
+      find('.theatre').scrollIntoView({block:'start'})
+    }
+  }
+})
+for (const link of all('[data-jump]')) {
+  link.onclick = event => {
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey) compare(previewIndex)
+  }
+}
+original.addEventListener('timeupdate', () => {
+  if (!original.seeking) {
+    const now = original.currentTime
+    makeCurrent(cues, now >= points[2] ? 2 : now >= points[1] ? 1 : 0)
+  }
+})
+
+let opener
+function playFilm(seconds) {
+  original.pause()
+  makeCurrent(tracks, tracks.filter(t => Number(t.dataset.start) <= seconds).length - 1)
+  seekFilm(seconds, true)
+}
+for (const link of all('[data-film]')) {
+  link.onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || !film.showModal) return
+    event.preventDefault()
+    opener = link
+    film.showModal()
+    playFilm(Number(link.dataset.film))
+  }
+}
+for (const track of tracks) track.onclick = () => playFilm(Number(track.dataset.start))
+recording.addEventListener('timeupdate', () => {
+  if (!recording.seeking) {
+    makeCurrent(tracks, tracks.filter(t => Number(t.dataset.start) <= recording.currentTime).length - 1)
+  }
+})
+find('.close').onclick = () => film.close()
+film.onclick = event => { if (event.target === film) film.close() }
+film.addEventListener('close', () => {
+  recording.pause()
+  opener?.focus({preventScroll:true})
+})
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    recording.pause()
+    original.pause()
+  }
+})
+
+for (const image of all('#hero-frame,.still')) {
+  function failed() {
+    if (image.hidden) return
+    image.hidden = true
+    const big = image.id === 'hero-frame'
+    const retry = document.createElement(big ? 'button' : 'span')
+    retry.className = big ? 'image-error big' : 'image-error mini'
+    retry.textContent = big ? '图片载入失败，点此重试' : '重试配图'
+    if (!big) {
+      retry.tabIndex = 0
+      retry.setAttribute('role', 'button')
+      retry.onkeydown = e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          retry.click()
+        }
+      }
+    }
+    retry.onclick = event => {
+      event.preventDefault()
+      event.stopPropagation()
+      retry.remove()
+      image.hidden = false
+      image.src = image.src
+    }
+    if (big) image.parentNode.after(retry)
+    else image.after(retry)
+  }
+  image.addEventListener('error', failed)
+  if (image.complete && !image.naturalWidth) failed()
+}
+
 // 仅在正式官网与本机试用服务启用，始终需要主动选择。
 const opt=document.querySelector('#stats'), state=document.querySelector('#stats-state')
 const official=['https://jingshenkeji.cn','https://www.jingshenkeji.cn'].includes(location.origin)
 const local=location.protocol==='http:'&&location.hostname==='127.0.0.1'
 if(!official&&!local){
-  opt.closest('p').hidden=true
+  opt.closest('.consent').hidden=true
 }else{
-  if(local)opt.parentElement.nextSibling.textContent=' · 本机试用，数据仅留在本机。'
+  opt.disabled=false
+  if(local)document.querySelector('#stats-info').textContent='本机试用，数据仅留在本机。'
   const source=channels.includes(channel)?channel:'direct'
   function track(kind){
     if(!opt.checked)return
@@ -211,4 +933,5 @@ if(!official&&!local){
   document.querySelector('#download-windows')?.addEventListener('click',()=>track('windows'))
 }
 </script>
-</body></html>
+</body>
+</html>

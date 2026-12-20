@@ -1,6 +1,6 @@
 # 官网源码
 
-线上地址：<https://jingshenkeji.cn/>；安装包和演示图存放在阿里云 OSS：<https://yj.jingshenkeji.cn/>。
+[影记官网](https://jingshenkeji.cn/) 的安装包、实录、示例原片、配图和笔记包存放在阿里云 OSS，下载域名为 `yj.jingshenkeji.cn`。
 
 ## 本地构建
 
@@ -8,7 +8,13 @@
 python3 website/build.py --check
 ```
 
-`site.json` 保存版本、下载包、演示图和校验值；`template.html` 通过 `{{version}}`、`{{download_url}}` 等占位符读取配置。
+站点配置 `site.json` 保存平台独立版本、下载包、校验值和演示素材的对象名。首页模板通过 `{{version}}`、`{{download_url}}` 等字段读取配置。样式、脚本和小图标分别位于 `style.css`、`interaction.js` 和 `icons/`。构建将它们和图标许可嵌入 `index.html`，ECS 仍然只需切换这一个文件。
+
+## 交互演示
+
+- 首屏和功能入口使用同一条 40 秒实录，`#demo` 和 `#collections` 分别定位到飞书和定时同步。实录来自不同任务，剪辑略去了等待。
+- `#compare` 对照的是独立的双黑洞示例短片，三组时间点与 Markdown 和三张原图匹配。更换原片时一起核对配图、时间点、文件大小和压缩包内的相对路径。
+- 演示对象使用独立文件名，包含内容 SHA-256 的前 12 位。先上传新文件，确认匿名 GET 的完整摘要一致，视频要返回 `video/mp4` 并支持分段请求。更新 `demos` 对应的键后重新构建，保留旧对象以便回滚。安装包和更新清单有自己的版本约定，和演示文件分开管理。
 
 ## 发版
 

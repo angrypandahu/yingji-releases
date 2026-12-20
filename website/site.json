@@ -2,9 +2,15 @@
   "base_url": "https://yj.jingshenkeji.cn",
   "icon": "icon.png",
   "demos": {
-    "feishu_chat": "feishu-chat.gif",
-    "feishu_note": "feishu-note.png",
-    "collections": "collections.gif"
+    "hero_icon": "yingji-web-cf5e906ca23d-icon.png",
+    "film_cover": "yingji-web-3d898f23fbe5-film.jpg",
+    "opening": "yingji-web-8fc51f8c1514-opening.jpg",
+    "frame1": "yingji-web-72cdccde1ffd-note-01.jpg",
+    "frame2": "yingji-web-b36778ab9db3-note-02.jpg",
+    "frame3": "yingji-web-02329d473f17-note-03.jpg",
+    "demo_video": "yingji-web-5c43fc4cd96d-demo.mp4",
+    "source_video": "yingji-web-3f360b588738-source.mp4",
+    "note_zip": "yingji-web-0d039a3511ba-black-holes-note.zip"
   },
   "repo": "angrypandahu/yingji-releases",
   "downloads": {

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import base64
 import hashlib
 import json
 from pathlib import Path
@@ -58,6 +59,20 @@ def apply_release(site, release):
         site["downloads"][platform] = record
 
 
+def embed_assets(template):
+    # ECS 原子切换单个 HTML。小图标、样式和交互随页面一起生效。
+    for key, filename in (("style", "style.css"), ("interaction", "interaction.js")):
+        template = template.replace("{{" + key + "}}", (ROOT / filename).read_text().rstrip())
+
+    def icon(match):
+        data = (ROOT / "icons" / match[1]).read_bytes()
+        return "data:image/svg+xml;base64," + base64.b64encode(data).decode("ascii")
+
+    license_text = (ROOT / "icons" / "LICENSE.txt").read_text().strip()
+    template = template.replace("{{icon_license}}", license_text)
+    return re.sub(r"assets/icons/([A-Za-z0-9]+\.svg)", icon, template)
+
+
 def render(site, template, check=False):
     downloads = site["downloads"]
     windows = downloads.get("windows")
@@ -87,6 +102,8 @@ def render(site, template, check=False):
                 prefix + "size": f"{item['bytes'] / 1024**2:.0f}MB",
                 prefix + "release_url": f"https://github.com/{site['repo']}/releases/tag/{item['version']}",
             })
+    if "{{style}}" in template or "{{interaction}}" in template:
+        template = embed_assets(template)
     return re.sub(r"{{(\w+)}}", lambda m: values[m[1]], template)
 
 
